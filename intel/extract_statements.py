@@ -113,6 +113,17 @@ def score(kind, rows):
     return sc
 
 
+def content_kind(page):
+    """Statement page whose heading is missing or on another page: decided by its line items (strict, all parts must be present)."""
+    rows = parse_page(page)
+    if len(rows) < 10: return None
+    labs = " | ".join(r["label"].lower() for r in rows)
+    if re.search(r"total assets", labs) and re.search(r"total (equity and liabilities|liabilities and equity|equity & liabilities)", labs): return "BS"
+    if re.search(r"operating activities", labs) and re.search(r"cash and (cash equivalents|bank)", labs) and re.search(r"investing|financing", labs): return "CF"
+    if re.search(r"(profit|loss|income)[^|]*before[^|]*(tax|levy)", labs) and re.search(r"per share|(profit|loss)[^|]*(for the|after)[^|]*(period|year|quarter|tax)|net (profit|loss)", labs) and re.search(r"revenue|sales|income|turnover|mark-?up|premium|rentals", labs): return "IS"
+    return None
+
+
 def extract_doc(txt):
     pages = [p for p in txt.split("\f") if p.strip()]
     found = []
@@ -120,6 +131,7 @@ def extract_doc(txt):
         m = MARK.search(p)
         pg = m.group(1).strip() if m else "?"
         kind, head = classify(p)
+        if not kind and not re.search(r"notes to|auditor|report of", head, re.I): kind = content_kind(p)
         nums = len(re.findall(r"\d[\d,]{3,}", p))
         if kind and nums >= 12 and not re.search(r"notes to the", head, re.I):
             found.append({"kind": kind, "head": head, "pg": pg, "text": p})
