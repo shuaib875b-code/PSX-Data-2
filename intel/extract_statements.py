@@ -22,8 +22,8 @@ OUT = ROOT / "state" / "intel_extract"
 
 NUM = re.compile(r"^\(?-?\d[\d,]*(\.\d+)?\)?,?$|^[-—–]$")
 HEAD = {
-    "IS": re.compile(r"statement of profit or loss|profit and loss account|profit or loss account|income statement|statement of comprehensive income|statement of profit and loss|profit or loss for the (quarter|period|year|half|nine|three|six)", re.I),
-    "BS": re.compile(r"statement of financial position|balance sheet|statement of assets and liabilities|financial position as (at|on)", re.I),
+    "IS": re.compile(r"statement of PRO or loss|PRO and loss account|PRO or loss account|income statement|statement of comprehensive income|statement of PRO and loss|PRO or loss for the (quarter|period|year|half|nine|three|six)".replace("PRO", r"pro\s?f?\s?it"), re.I),
+    "BS": re.compile(r"statement of financial position|statement of financ\b|statement of financ(?=[^a-z]|$)|balance sheet|statement of assets and liabilities|financial position as (at|on)", re.I),
     "CF": re.compile(r"statement of cash flows?|cash flows? statement", re.I),
 }
 MARK = re.compile(r"\[\[PDFPAGE ([^\]]*)\]\]")
@@ -119,6 +119,9 @@ def content_kind(page):
     if len(rows) < 10: return None
     labs = " | ".join(r["label"].lower() for r in rows)
     if re.search(r"total assets", labs) and re.search(r"total (equity and liabilities|liabilities and equity|equity & liabilities)", labs): return "BS"
+    if re.search(r"non[- ]?current assets", labs) and re.search(r"current assets", labs) and re.search(r"cash and bank|cash & bank|bank balances|cash and cash equivalents", labs) and re.search(r"trade debts|stock[- ]in[- ]trade|inventor|receivable", labs): return "BS"       # assets side of a balance sheet whose heading and totals are missing
+    if re.search(r"property,? plant", labs) and re.search(r"stock[- ]in[- ]trade|inventor|stores", labs) and re.search(r"trade debts|receivable|debtors", labs) and re.search(r"cash and bank|cash & bank|bank balances|cash and cash equivalents", labs): return "BS"
+    if re.search(r"share capital|issued, subscribed", labs) and re.search(r"current liabilities", labs) and re.search(r"payable|creditors|accrued", labs) and re.search(r"reserve|accumulated|unappropriated", labs): return "BS"      # equity-and-liabilities side
     if re.search(r"operating activities", labs) and re.search(r"cash and (cash equivalents|bank)", labs) and re.search(r"investing|financing", labs): return "CF"
     if re.search(r"(profit|loss|income)[^|]*before[^|]*(tax|levy)", labs) and re.search(r"per share|(profit|loss)[^|]*(for the|after)[^|]*(period|year|quarter|tax)|net (profit|loss)", labs) and re.search(r"revenue|sales|income|turnover|mark-?up|premium|rentals", labs): return "IS"
     return None
@@ -133,7 +136,7 @@ def extract_doc(txt):
         kind, head = classify(p)
         if not kind and not re.search(r"notes to|auditor|report of", head, re.I): kind = content_kind(p)
         nums = len(re.findall(r"\d[\d,]{3,}", p))
-        if kind and nums >= 12 and not re.search(r"notes to the", head, re.I):
+        if kind and (nums >= 12 or len(parse_page(p)) >= 10) and not re.search(r"notes to the", head, re.I):
             found.append({"kind": kind, "head": head, "pg": pg, "text": p})
         elif not kind and found and nums >= 12 and found[-1]["kind"] == "BS" and found[-1].get("cont", 0) < 2 \
                 and re.search(r"\bnote\b|audited|rupees|rs\.", head, re.I) and not re.search(r"notes to|statement|report|auditor", head, re.I):
