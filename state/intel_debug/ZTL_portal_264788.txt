@@ -1,0 +1,437 @@
+[[PDFPAGE 1]]
+2025
+[[PDFPAGE 2]]
+r 4
+Contents
+Company Information 02
+Directors’ Report 03
+Statement of Financial Position 04
+Statement of Profit and Loss Account 05
+Statement of Comprehensive Income 06
+Statement of Cash Flows 07
+Statement of Changes in Equity 08
+Notes to the Financial Statements 09
+Directors’ Report in Urdu 10
+L 4
+[[PDFPAGE 3]]
+in 7
+ZEPHYR
+TEXTILES LIMITED
+Company Information
+BOARD OF DIRECTORS: Mr. Mussaid Hanif CEO
+Mr. Arbab Muhammad Khan
+Mr. Sheikh Muhammad Iqbal
+Ms. Tehniyat Mussaid Chairperson
+Ms. Sabah Burhan
+Ms. Sarah Naviwala
+Ms. Ayesha Naweed
+AUDIT COMMITTEE: Ms. Ayesha Naweed Chairperson/Member
+Ms. Sarah Naviwala Member
+Ms. Tehniyat Mussaid Member
+HR & REMUNERATION COMMITTEE: Ms. Ayesha Naweed Chairperson/Member
+Mr. Arbab Muhammad Khan Member
+Ms. Sabah Burhan Member
+CHIEF FINANCIAL OFFICER: Mr. Naveed Aleem
+COMPANY SECRETARY: Mr. Abdul Jabbar
+AUDITORS: BDO Ebrahim & Co. Chartered Accountants
+LEGAL ADVISOR; Ahmad Law Firm
+Advocate High Court
+Suit No. 7, Block No. 9, Shabbir Town,
+Executive Suits, 2.5 Km Raiwind Road,
+Lahore-54000, Pakistan
+BANKERS TO THE COMPANY: Habib Bank Limited National Bank of Pakistan
+Allied Bank Limited MCB Bank Limited
+Askari Bank Limited The Bank of Punjab
+United Bank Limited Faysal Bank Limited
+Habib Metropolitan Bank Limited Meezan Bank Limited
+Bank Al Habib Limited Silk Bank Limited
+MILLS: 1 km, Balloki Bhai Pheru Road (Weaving unit & Power plant)
+Bhai Pheru.
+Phone : 0494 - 512007-9, 513103-5
+Fax : 0494 - 512011
+63 km, Gulshan Adda, (Towel Unit)
+Jumber Khurd, District Kasur.
+REGISTERED & HEAD OFFICE: 3rd Floor, IEP Building,
+97 B/D-I, Gulberg III, Lahore
+E-mail: info@zephyr.com.pk
+Website: www.zephyrtextiles.com
+Phone : 042 35782905 - 15
+Fax : 042 35753202
+Note: Zephyr’s Company Information & Financial Statements are also available at the above website.
+02] ACCOUNTS FOR THE 1” QUARTER ENDED SEPTEMBER 30, 2025
+u oa
+[[PDFPAGE 4]]
+Directors of Zephyr Textiles Limited are pleased to present the un-audited interim
+financial statements for the first quarter ended September 30, 2025. These interim
+financial statements are presented in accordance with the requirements of the
+Companies Act, 2017.
+Financial Performance
+During the quarter, the Company achieved net sales of PKR 1,961.93 million,
+compared to PKR 2,178.26 million in the corresponding period last year, reflecting a
+decline of 9.93%. The decrease in sales was mainly due to subdued market demand,
+reduced export orders, and pricing pressures in key product segments. Despite the
+lower sales turnover, gross profit improved by 11.38%, reaching PKR 233.70 million
+against PKR 209.82 million in the same quarter of the previous year. The
+improvement in gross margins reflects better cost management, enhanced production
+efficiencies, and a more favorable product mix.
+A notable positive development was the substantial reduction in financial charges by
+34.52%, from PKR 82.55 million to PKR 54.05 million, owing to improved liquidity
+management, reduced borrowing costs, and timely repayment of loans. As a result, the
+Company recorded a profit before taxation of PKR 31.29 million , compared to a loss
+before taxation of PKR 12.35 million in the same quarter last year, marking a strong
+turnaround of 353.30%.
+
+
+
+
+                                                     0.16
+
+Looking ahead, management remains cautiously optimistic about the Company’s future
+performance. The focus will remain on operational excellence, expansion in value-added
+products, and exploring new export opportunities. Continued emphasis will be placed on
+technology upgradation, efficiency improvement, and financial discipline to strengthen
+profitability and shareholder value.
+The directors would like to record their appreciation for the continued commitment and hard
+work being carried out by the employees of the Company.
+
+
+
+
+  Mussaid Hanif                                                     Arbab Muhammad Khan
+  Chief Executive                                                   Execu ve Director
+  Lahore
+  October 30 , 2025
+                                      30, 2025
+[[PDFPAGE 5]]
+As at September 30, 2025
+
+
+                                                                                                 September 30, 2025      June 30, 2025
+
+
+
+ASSETS
+NON CURRENT ASSETS
+Property plant & equipment                                                                              2,886,390,930       2,919,251,924
+Right of use assets                                                                                          332,944             459,448
+Capital work in progress                                                                                   13,851,429         18,048,239
+Intagible assets                                                                                                    -            299,878
+                                                                                                        2,900,575,303       2,938,059,489
+
+Long term and deposits                                                                                     25,474,124         25,474,124
+
+CURRENT ASSETS
+Stores, spares and loose tools                                                                            246,155,032        230,424,873
+Stock in trade                                                                                          2,086,767,871       1,942,040,058
+Loans and advances                                                                                         82,018,502         66,992,300
+Trade debts                                                                                               654,829,278        961,464,521
+Trade deposits and prepayments                                                                             27,436,116         25,314,615
+T ax refunds due from Governments                                                                         448,838,166        416,046,231
+Other receivables                                                                                         127,426,486        132,362,795
+Short term investments                                                                                      7,400,239          7,400,239
+Cash and bank balances                                                                                     67,875,964         27,409,493
+                                                                                                        3,748,747,654       3,809,455,125
+
+                                                                                                        6,674,797,081       6,772,988,738
+
+
+EQUITY AND LIABILITIES
+SHARE CAPITAL
+Authorized share capital
+62,500,000 ordinary shares of Rs. 10 each                                                                 625,000,000        625,000,000
+
+Issued, subscribed and paid-up share capital
+59,428,729 ordinary shares of Rs. 10 each                                                                 594,287,290        594,287,290
+UNAPPROPRIATED PROFIT                                                                                   1,539,928,330       1,562,646,635
+CONTRIBUTION FROM SPONSOR                                                                                 39,000,000                   -
+SURPLUS ON REVALUATION OF PROPERTY, PLANT & EQUIPMENT                                                    366,410,368         373,283,383
+                                                                                                        2,539,625,988       2,530,217,308
+LONG TERM LOANS                                                                                            42,066,889          44,722,309
+DEFERRED LIABILITIES                                                                                      284,305,549        279,070,999
+LEASE LIABILITIES                                                                                                   -                    -
+DEFERRED GRANT                                                                                              1,390,684          1,390,684
+CURRENT LIABILITIES
+Creditors, accrued and other liabilities                                                                2,075,432,578       1,866,592,689
+Contract liabilities                                                                                      162,728,976         46,108,472
+Accrued mark up                                                                                            35,642,687         19,806,465
+Short term finances - Secured                                                                            1,521,443,168       1,972,919,250
+Unclaimed dividend                                                                                           829,907             829,907
+Current portion of long term liabilities                                                                   11,330,655         11,330,655
+                                                                                                        3,807,407,971       3,917,587,438
+CONTIGENCIES AND COMMITMENTS                                                                                        -                    -
+
+                                                                                                         6,674,797,081      6,772,988,738
+
+
+The annexed notes 1 to 8 form an integral part of these condensed interim financial statements.
+
+
+
+
+                                                                                                                                      30, 2025
+[[PDFPAGE 6]]
+                                  September 30, 2025
+
+
+
+                                                                                     2025             2024
+
+
+SALES                                                                              1,961,927,851 2,178,259,075
+COST OF SALES                                                                      1,728,225,582 1,968,437,586
+GROSS PROFIT                                                                         233,702,269    209,821,489
+
+OPERATING EXPENSES
+Distribution Costs                                                                   114,035,327    133,822,962
+Administrative Cost                                                                   30,356,886     29,594,762
+Other Operating Expenses                                                              12,116,052     11,237,356
+                                                                                     156,508,265    174,655,080
+                                                                                      77,194,004     35,166,409
+
+Other Operating Income                                                                 8,143,459     35,025,962
+OPERATING PROFIT/(LOSS)                                                               85,337,463     70,192,371
+Finance Cost                                                                          54,047,070     82,545,501
+PROFIT/(LOSS) BEFORE TAXATION                                                         31,290,393    (12,353,130)
+Levy and taxation                                                                     21,881,713     23,019,878
+PROFIT/(LOSS) AFTER TAXATION                                                           9,408,680    (35,373,008)
+
+
+EARNING PER SHARE-BASIC & DILUTED                                                            0.16         (0.60)
+
+The annexed notes 1 to 8 form an integral part of these condensed interim financial statements.
+
+
+
+
+                                          30, 2025
+[[PDFPAGE 7]]
+for the 1st Quarter ended September 30, 2025 (Un-Audited)
+
+
+
+                                                                                     2025           2024
+
+
+
+Profit/(loss) for the period after taxation                                        9,408,680      (35,373,008)
+Other comprehensive income
+Other comprehensive income for the period                                                   -              -
+Total comprehensive income/(loss) for the period                                  9,408,680      (35,373,008)
+
+
+The annexed notes 1 to 8 form an integral part of these condensed interim financial statements.
+
+
+
+
+                                                                                                               30, 2025
+[[PDFPAGE 8]]
+for the 1st Quarter ended September 30, 2025 (Un-Audited)
+
+
+                                                                                             2025               2024
+
+
+CASH FLOW FROM OPERATING ACTIVITIES
+Prot/(loss) for the period before taxation                                                      31,290,393   (12,353,130)
+Adjustments for:
+               Depreciation & amortization                                                    63,445,123       53,040,726
+               Gain on sale of xed assets                                                             -        1,696,772
+               Dividends, capital gains & other (income)/loss                                          -           (2,101)
+               Provision for staff gratuity                                                   11,585,502       16,609,762
+               Financial charges                                                              54,047,070       82,545,501
+                                                                                             129,077,695      153,890,660
+                                                                                             160,368,088      141,537,530
+(Increase)/Decrease in current assets
+               Stores, spares and loose tools                                               (15,730,159)  (71,486,627)
+               Stock in trade                                                              (146,727,813) (226,838,858)
+               Trade debts                                                                   306,635,243 (131,525,080)
+               Loans and advances                                                           (15,026,202)      (94,001)
+               Trade deposits, prepayments & other receivables                               125,082,833 (142,787,087)
+                                                                                            254,233,902 (572,731,653)
+Increase/(Decrease) in current liabilities
+               Creditors, accrued and other liabilities                                    (343,804,763)      263,014,554
+Cash ow from operations                                                                         70,797,227 (168,179,569)
+               Financial charges paid                                                        (38,210,848) (78,060,451)
+               Taxes paid                                                                    (34,756,665) (37,524,596)
+               Gratuity paid                                                                  (5,685,960)   (4,181,204)
+                                                                                             (78,653,473) (119,766,251)
+Net cash ow from operating activities                                               (A)          7,856,246 (287,945,820)
+CASH FLOW FROM INVESTING ACTIVITIES
+                Long term advances, deposits and deferred costs                                      -           (148,500)
+                Sale proceeds of xed assets                                                         -          10,060,000
+                Dividends recieved                                                                   -               2,101
+                Proceeds from sale of short term investment                                          -         39,407,276
+                Fixed capital expenditure                                                   (34,354,210)      (42,679,540)
+Net cash flow from investing activities                                              (B)    (34,354,210)         6,641,337
+CASH FLOW FROM FINANCING ACTIVITIES
+                Short term nances - secured                                                  85,332,348      318,000,000
+                Long term nances - secrued                                                   (2,655,421)      (2,655,421)
+Net cash flow from nancing activities                                               (C)      82,676,927      315,344,579
+NET INCREASE IN CASH AND CASH EQUIVALENTS                                        ( A+B+C )       40,466,471    34,040,096
+CASH AND CASH EQUIVALENTS AT THE BEGINNING OF THE PERIOD                                         27,409,493    57,800,455
+CASH AND CASH EQUIVALENTS AT THE END OF THE PERIOD                                               67,875,964    91,840,551
+
+The annexed notes 1 to 8 form an integral part of these condensed interim nancial statements.
+
+
+
+
+                                               30, 2025
+[[PDFPAGE 9]]
+for the 1st Quarter ended September 30, 2025 (Un-Audited)
+
+
+
+
+Balance as at June 30, 2024                          594,287,290   486,755,448 1,493,865,963     2,574,908,701
+
+Net prot for the period                                   -              -       (35,373,008)    (35,373,008)
+
+Current year incremental depreciation - net of tax         -        (7,636,683)      7,636,683           -
+
+Balance as at September 30, 2024                     594,287,290 479,118,765 1,466,129,638 2,539,535,693
+
+Balance as at June 30, 2025                          594,287,290 373,283,383 1,523,646,635 2,491,217,308
+
+Net prot/(loss) for the period                            -              -         9,408,680       9,408,680
+
+Current year incremental depreciation - net of tax         -        (6,873,015)     6,873,015            -
+
+Balance as at September 30, 2025                     594,287,290 366,410,368 1,539,928,330 2,500,625,988
+
+
+The annexed notes 1 to 8 form an integral part of these condensed interim nancial statements.
+
+
+
+
+                                                                                                             30, 2025
+[[PDFPAGE 10]]
+for the 1st Quarter ended September 30, 2025 (Un-Audited)
+
+1. These financial statements have been prepared in accordance wih the requirements of International Accounting
+     Standard(IAS) 34 "Interim Financial Reporting".
+
+2. These financial statements are un-audited and are being submitted to shareholders as required by Section 237 of the
+     Companies Act, 2017.
+
+3. The accounting policies adopted for the prepartion of the accounts are the same as those applied in the prepartion of the
+     preceding annual published financial statements of the company for the year ended June 30, 2025.
+
+
+4. Contigencies and Comitments
+     4.1 Commitments
+         Commitments against irrevocable letters of credit for import of machinery and raw material as at September 30, 2025
+         amounting to Rs.15.07 million (June 2025 : Rs.97.66 million)
+
+     4.2 Others
+         There are no other significant activities since June 30, 2025 affecting financial Statements.
+
+5.   Following is the cost of fixed assets that have been added / disposed off during the quarter ended:
+
+
+
+                                                                                 September 30, 2025        June 30, 2025
+
+
+
+     Additions in fixed assets                                                             30,157,401          405,169,856
+     Deletions in fixed assets                                                                    -             26,483,760
+     Additions in capital work in progress                                                13,851,430          252,152,055
+     Transfers from capital work in progress                                                     -            289,342,530
+
+6. EARNING PER SHARE - BASIC
+
+     Profit / (loss) after tax                                                              9,408,680           (35,373,008)
+     Weighted average number of ordinary shares                                           59,428,729            59,428,729
+     Earning / (loss) per share - basic                                                         0.16                 (0.60)
+
+7. DATE OF AUTHORISATION
+     These accounts have been approved by Board of Dirctors on October 30, 2025.
+
+8. COMPARATIVE FIGURES
+     Have been rearranged/reclassified wherever necessary for the purpose of comparison.
+     Have been rounded off to the nearest rupee.
+
+
+
+
+                                                30, 2025
+[[PDFPAGE 11]]
+7 4
+ZEPHYR
+TEXTILES (LIMITED
+ah
+ep L tins
+S201 eA ted betes Abe thd 2b edb List Hed PV 2025 7 300s FAH ML RAE
+tebe l BIbLely
+EGS
+Di G49. 93 ULL oh AK 2,178. 26Se ssi WU Soe ot 1,961. 9325 EL Funk vh_wteny,
+Ube SE tes de N bret Lie ub tuPl eve flol Stuy ile SAMS A teste
+LAVAS LANL ESE GR 1H 233.7104 LL BLL 209, 8245-700 11.38
+UGS Le Fibre ua DIG Sig EI
+SOIL PERE, Sue not 54,05 ne Lo 82.552 SU He Sued Souteobid Wer Bes Wwf
+Lue Faauott 2.35 Utut_-wiSU teu be te be t31 298 KE be SE vcect dt
+SM odcduine HA Lu S363 30L MUL the
+F300 4k I .
+
+we 2024 2025 UE OLY
+
+-9,93% 2,178,259,075 1,961,927,851 ears
+
+11.38% 209,821,489 233,702,269 Cost
+
+21.58% 70,192,371 85,337,463 doen
+
+-34.52% 82,545,501 54,047,070 eiAidul
+
+353.30% (12,353,130) 31,290,393 (Wer bofer®
+
+4.94% 23,019,878 21,881,713 uae
+
+126.60% (35,373,008) 9,408,680 (WA Brwl?
+
+126.60% (0.60) 0.16 (Ws)
+OLSEN Ete WL wher bibs SH ALI EIS He lh tote NL EISSN Hi teh uit
+BEG i phe P IW st StS SEINE Legg 2B Sitn LIAO le sh Pee
+ES FLL GL ge ser FI Sotsuptl yin
+Pn Sey
+eA LLICy bul F
+ay
+£2025 .47130
+
+) ACCOUNTS FOR THE 1° QUARTER ENDED SEPTEMBER 30, 2025
+a 4
+[[PDFPAGE 12]]
+rm al
+Eo SE
+Be aware, Be alert,
+Be safe
+P Learn about investing at
+www.jamapunji.pk
+Key features:
+t@ Licensed Entities Verification 4 Stock trading simulstor
+meter? (based on live feed from KSE)
+~ 5 4 = ) Knowledge center
+si rations Wt On 4 oA {8 Risk profiler
+lop irendho hse Snpmaccrenyey Me Financial catcutator
+Company Verification (% Subscription to Alerts (event
+@ Insurance & investrnent Checkiat notifications, corporate and
+PAC A reqguiatory actions)
+~ . @ Jamapunji application for
+mabile devico
+@ Ontine Quizzes
+La -
+Le pa 09 moe eves Jamanury) pe Memenurit_pk
+PRINTED MATTER
+If undelivered please return to
+TEXTILES LIMITED
+Zephyr Textiles Limited
+3 Floor, IEP Building, 97-B/D-1, Gulberg Ill,
+Lahore - Pakistan
+T +92 42 3578 2905
+F +92 42 3575 3202
+E info@zephyr.com.pk
+L zm
+
