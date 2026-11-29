@@ -22,8 +22,8 @@ OUT = ROOT / "state" / "intel_extract"
 
 NUM = re.compile(r"^\(?-?\d[\d,]*(\.\d+)?\)?,?$|^[-—–]$")
 HEAD = {
-    "IS": re.compile(r"statement of profit or loss|profit and loss account|profit or loss account|income statement|statement of comprehensive income|statement of profit and loss", re.I),
-    "BS": re.compile(r"statement of financial position|balance sheet|statement of assets and liabilities", re.I),
+    "IS": re.compile(r"statement of profit or loss|profit and loss account|profit or loss account|income statement|statement of comprehensive income|statement of profit and loss|profit or loss for the (quarter|period|year|half|nine|three|six)", re.I),
+    "BS": re.compile(r"statement of financial position|balance sheet|statement of assets and liabilities|financial position as (at|on)", re.I),
     "CF": re.compile(r"statement of cash flows?|cash flows? statement", re.I),
 }
 MARK = re.compile(r"\[\[PDFPAGE ([^\]]*)\]\]")
@@ -81,6 +81,7 @@ def basis_of(head):
 def classify(page):
     lines = [l for l in page.split("\n") if l.strip() and not MARK.match(l.strip())]
     head = re.sub(r"\s+", " ", " ".join(lines[:15]))
+    for a, b in (("\ufb01", "fi"), ("\ufb02", "fl"), ("\ufb00", "ff")): head = head.replace(a, b)
     for k in ("BS", "CF", "IS"):
         if HEAD[k].search(head):
             if k == "IS" and re.search(r"other comprehensive income", head, re.I) and not re.search(r"profit or loss|profit and loss", head, re.I):

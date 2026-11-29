@@ -66,6 +66,7 @@ def to_text(pdf_bytes):
             w, h = sizes[n]
             def one(tag, extra):
                 t = subprocess.run(["pdftotext", "-layout", "-f", str(n), "-l", str(n)] + extra + [p, "-"], capture_output=True).stdout.decode("utf8", "ignore").replace("\f", "")
+                for a, b in (("\ufb01", "fi"), ("\ufb02", "fl"), ("\ufb00", "ff"), ("\ufb03", "ffi"), ("\ufb04", "ffl")): t = t.replace(a, b)     # ligatures (e.g. "proﬁt") broke heading matches
                 return f"[[PDFPAGE {n}{tag}]]\n" + t
             if is_spread(p, n, w, h):
                 spreads += 1
@@ -77,8 +78,14 @@ def to_text(pdf_bytes):
         pages = len(parts)
         body = sum(len(re.sub(r"\s", "", x)) for x in parts)
         ocr = False
+        _WORDS = re.compile(r"\b(the|and|of|for|total|note|notes|assets|profit|cash|income|equity|rupees|limited|statement|financial|period|ended|per|share)\b", re.I)
+        def garbled(x): return len(re.sub(r"\s|\[\[PDFPAGE[^\]]*\]\]", "", x)) > 300 and len(_WORDS.findall(x)) < 2      # broken font encoding: text layer is noise
+        _STM = re.compile(r"statement\s+of\s+(financial\s+position|profit|comprehensive|cash\s+flow)|balance\s+sheet|profit\s+and\s+loss\s+account|income\s+statement", re.I)
+        def thin(x): return bool(_STM.search(x[:900])) and len(re.findall(r"\d[\d,]{2,}", x)) < 12 and len(re.sub(r"\s", "", x)) < 2500      # statement heading with the table missing: the table is a picture
+        gar = [i for i, x in enumerate(parts) if garbled(x) or thin(x)]
+        if pages and sum(1 for i in gar if garbled(parts[i])) >= 0.6 * pages: body = 0       # whole report unreadable as text: read it as pictures
         if pages and body / max(pages, 1) >= 400 and os.environ.get("MIXED_OCR", "1") == "1":     # text layer present, but statement pages can be pictures: OCR only the near-empty pages
-            weak = [i for i, x in enumerate(parts) if len(re.sub(r"\s|\[\[PDFPAGE[^\]]*\]\]", "", x)) < 150 and " L" not in x[:20] and " R" not in x[:20]][:120]
+            weak = [i for i, x in enumerate(parts) if len(re.sub(r"\s|\[\[PDFPAGE[^\]]*\]\]", "", x)) < 150 and " L" not in x[:20] and " R" not in x[:20] or i in gar][:120]
             if weak and len(weak) < 0.97 * pages:
                 from concurrent.futures import ThreadPoolExecutor
                 env = dict(os.environ, OMP_THREAD_LIMIT="1")
