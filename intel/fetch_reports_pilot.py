@@ -35,8 +35,19 @@ def dl(url, tries=4):
 
 
 def page_sizes(path):
-    out = subprocess.run(["pdfinfo", "-f", "1", "-l", "100000", path], capture_output=True).stdout.decode("utf8", "ignore")
-    return {int(m.group(1)): (float(m.group(2)), float(m.group(3))) for m in re.finditer(r"Page\s+(\d+)\s+size:\s+([\d.]+) x ([\d.]+)", out)}
+    def run(pth):
+        n = subprocess.run(["pdfinfo", pth], capture_output=True).stdout.decode("utf8", "ignore")
+        m = re.search(r"Pages:\s+(\d+)", n); last = int(m.group(1)) if m else 100000
+        out = subprocess.run(["pdfinfo", "-f", "1", "-l", str(last), pth], capture_output=True).stdout.decode("utf8", "ignore")
+        return {int(m.group(1)): (float(m.group(2)), float(m.group(3))) for m in re.finditer(r"Page\s+(\d+)\s+size:\s+([\d.]+) x ([\d.]+)", out)}
+    s = run(path)
+    if s: return s
+    fixed = path + ".gs.pdf"      # damaged or odd PDF: rewrite it with ghostscript and read the rewrite in place
+    subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite", "-sOutputFile=" + fixed, path], capture_output=True)
+    if os.path.exists(fixed):
+        s = run(fixed)
+        if s: os.replace(fixed, path)
+    return s
 
 
 def is_spread(path, n, w, h):
