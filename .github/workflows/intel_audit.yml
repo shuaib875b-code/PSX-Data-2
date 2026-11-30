@@ -1,0 +1,23 @@
+name: Intel audit docs
+on: workflow_dispatch
+permissions:
+  contents: write
+concurrency: intel-audit
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: false
+      matrix: {i: [0, 1, 2, 3, 4, 5]}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr
+      - run: pip install -q requests
+      - run: python3 intel/audit_docs.py ${{ matrix.i }} 6
+      - run: |
+          git config user.name "psx-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state/intel_audit; git commit -m "audit shard ${{ matrix.i }}" || true
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push -q && break || sleep 10; done
