@@ -43,7 +43,8 @@ def page_sizes(path):
     s = run(path)
     if s: return s
     fixed = path + ".gs.pdf"      # damaged or odd PDF: rewrite it with ghostscript and read the rewrite in place
-    subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite", "-sOutputFile=" + fixed, path], capture_output=True)
+    try: subprocess.run(["gs", "-q", "-dNOPAUSE", "-dBATCH", "-sDEVICE=pdfwrite", "-sOutputFile=" + fixed, path], capture_output=True)
+    except FileNotFoundError: return s
     if os.path.exists(fixed):
         s = run(fixed)
         if s: os.replace(fixed, path)
