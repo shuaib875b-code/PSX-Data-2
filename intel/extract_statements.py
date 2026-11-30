@@ -26,6 +26,11 @@ HEAD = {
     "BS": re.compile(r"statement of financial position|statement of financ\b|statement of financ(?=[^a-z]|$)|balance sheet|statement of assets and liabilities|financial position as (at|on)", re.I),
     "CF": re.compile(r"statement of cash flows?|cash flows? statement", re.I),
 }
+FUZZY = {
+    "BS": re.compile(r"statemen.{0,2}\s*o[fl]?\s*financ\w{0,3}\s*posit\w{0,3}|balanc\w\s*shee.|statemen.{0,2}\s*o[fl]?\s*assets\s*and\s*liab", re.I),
+    "CF": re.compile(r"statemen.{0,2}\s*o[fl]?\s*cash\s*fl\w{1,3}", re.I),
+    "IS": re.compile(r"statemen.{0,2}\s*o[fl]?\s*pro.{1,3}t\s*(or|and|0r)\s*lo.{1,2}|pro.{1,3}t\s*(or|and)\s*lo.{1,2}\s*acc\w*|income\s*statemen.", re.I),
+}
 MARK = re.compile(r"\[\[PDFPAGE ([^\]]*)\]\]")
 
 
@@ -86,6 +91,11 @@ def classify(page):
         if HEAD[k].search(head):
             if k == "IS" and re.search(r"other comprehensive income", head, re.I) and not re.search(r"profit or loss|profit and loss", head, re.I):
                 return None, head           # the OCI statement, not the income statement
+            return k, head
+    # second pass: OCR-damaged headings ("STATEMENI OF PROFIT OR L0SS", "TIIE", dropped letters)
+    for k, rx in FUZZY.items():
+        if rx.search(head):
+            if k == "IS" and re.search(r"other comprehensive income", head, re.I) and not re.search(r"pro.{1,3}t\s*(or|and)\s*lo", head, re.I): return None, head
             return k, head
     return None, head
 

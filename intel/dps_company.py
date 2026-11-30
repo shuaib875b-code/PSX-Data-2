@@ -38,6 +38,9 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chr
 PAUSE = 1.0   # seconds before every request (the portal rate-limits bursts)
 MONTHS = {m: i for i, m in enumerate(calendar.month_name) if m}
 KIND = [
+    ("website_pointer", re.compile(r"on (the )?company'?s? website|uploaded on (the )?website", re.I)),
+    ("board_meeting", re.compile(r"board meeting|bod meeting|meeting of (the )?board|notice of (the )?(board|bod)", re.I)),
+    ("notice", re.compile(r"advertisement|newspaper|placement of|intimation", re.I)),
     ("annual_report", re.compile(r"transmission of (the )?annual|annual (report|financial statements|accounts)", re.I)),
     ("half_year_report", re.compile(r"transmission of (the )?half|half.?yearly (report|accounts)", re.I)),
     ("quarterly_report", re.compile(r"transmission of (the )?(1st|2nd|3rd|first|third|quarterly)|quarterly (report|accounts)", re.I)),
