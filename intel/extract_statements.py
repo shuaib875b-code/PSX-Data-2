@@ -129,6 +129,7 @@ def content_kind(page):
     if len(rows) < 10: return None
     labs = " | ".join(r["label"].lower() for r in rows)
     if re.search(r"total assets", labs) and re.search(r"total (equity and liabilities|liabilities and equity|equity & liabilities)", labs): return "BS"
+    if re.search(r"total assets", labs) and re.search(r"total (liabilities and [^|]{0,30}(equity|fund)|(equity|fund)[^|]{0,20} and liabilities)", labs): return "BS"       # modaraba / REIT wording: "certificate holders' equity", "unit holders' fund"
     if re.search(r"non[- ]?current assets", labs) and re.search(r"current assets", labs) and re.search(r"cash and bank|cash & bank|bank balances|cash and cash equivalents", labs) and re.search(r"trade debts|stock[- ]in[- ]trade|inventor|receivable", labs): return "BS"       # assets side of a balance sheet whose heading and totals are missing
     if re.search(r"property,? plant", labs) and re.search(r"stock[- ]in[- ]trade|inventor|stores", labs) and re.search(r"trade debts|receivable|debtors", labs) and re.search(r"cash and bank|cash & bank|bank balances|cash and cash equivalents", labs): return "BS"
     if re.search(r"share capital|issued, subscribed", labs) and re.search(r"current liabilities", labs) and re.search(r"payable|creditors|accrued", labs) and re.search(r"reserve|accumulated|unappropriated", labs): return "BS"      # equity-and-liabilities side
