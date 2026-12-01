@@ -1,0 +1,754 @@
+[[PDFPAGE 1]]
+iTANZ
+Interim Report for the
+nine month meat ended | March 31, 2026
+|
+| ITANZ TECHNOLOGIES LIMITED
+[[PDFPAGE 2]]
+|
+02 Corporate Information
+03 Directors’ Review
+FINANCIAL STATEMENTS
+
+08 Condensed Interim Statement of Financial Position
+
+10 Condensed Interim Statement of Profit or Loss
+
+11 Condensed Interim Statement of Comprehensive Income
+
+12 Condensed Interim Statement of Changes in Equity
+
+13 Condensed Interim Statements of Cash Flows
+
+14 Notes to the Condensed Interim Financial Information
+Scanned with
+| © CamScanner’
+[[PDFPAGE 3]]
+MR iTANZ |
+BOARD OF DIRECTORS
+Syed Ahmed Bilal Chairperson/Non-Executive Director
+Syed Asim Zafar Chief Executive Officer
+Mr. Muhammad Amin Shakir Executive Director
+Mr. Amer Khan Independent Director
+Mr. Muhammad Yousuf Independent Director
+Mr. Amir Raza Khan Non-Executive Director
+Ms. Hibatullah Khan Non-Executive Director
+AUDIT COMMITTEE
+Mr. Muhammad Yousuf Chairperson/Independent Director |
+| Mr. Amir Raza Khan Member/Non-Executive Director |
+Ms. Hibatullah Khan Member/Non-Executive Director |
+Mr. Muhammad Amin Shakir Member/Executive Director |
+HR & REMUNERATION COMMITTEE |
+|
+Mr. Amer Khan Chairperson/Independent Director |
+Ms. Hibatullah Khan Member/Non-Executive Director |
+| Mr. Amir Raza Khan Member/Non-Executive Director
+| CHIEF FINANCIAL OFFICER |
+| Mr. Muhammad Amin Shakir
+| COMPANY SECRETARY
+|
+| Mr. Muhammad Amin Shakir
+| EXTERNAL AUDITORS
+| Alam and Aulakh Chartered Accountants
+| SHARE REGISTRAR
+| F.D. Registrar Services (Private) Limited
+| Office No. 1705, 17th Floor, Saima Trade Tower-A,
+| | Chandigrah Road, Karachi-74000.
+TAX ADVISOR
+| Vector Vision
+| REGISTERED OFFICE
+623 B PCSIR Il, Lahore.
+| Web : www.itanztechnologies.com |
+| REGIONAL OFFICE
+|
+University of Karachi, (ICCBS), Building No.01,
+| Rom No. 104, Industrial Linkage and |
+| Technology Park, Karachi. |
+|
+| BANKERS |
+| Dubai Islamic Bank Limited. |
+| Bank Al Habib Limited
+COMPANY REGISTRATION NUMBER |
+CUIN 0021566
+| |
+|
+|
+|
+|
+|
+|
+|
+|
+| ES 5
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 4]]
+|
+|
+|
+Interim Financial Report | March 31, 2026 1 03: eae |
+,
+DIRECTORS’ REVIEW REPORT
+Dear Shareholders,
+On behalf of board of directors, we are pleased to announce the unaudited condensed interim financial statements for the
+nine-month period ended March 31, 2026.
+Operational and Financial Performance:
+During the nine-month period ended March 31, 2026, the Company delivered a strong financial performance supported by
+growth in core business volumes, successful execution of contracts, and continued operational discipline. Revenue from
+contracts with customers increased to Rs. 423.94 million as compared to Rs. 247.75 million in the corresponding period last |
+year, reflecting an increase of 71.1%. This growth was primarily driven by higher business volumes from existing customers, |
+increased activity under related party service arrangements, and contribution from local commercial contracts secured |
+during the period. |
+‘ : |
+Despite the significant increase in revenue, direct costs decreased to Rs. 102.84 million from Rs. 126.05 million in the |
+corresponding period last year, resulting in a notable improvement in profitability. Consequently, gross profit increased to Rs. |
+321.09 million compared to Rs. 121.69 million last year, while gross profit margin improved from 49.1% to 75.7%. | |
+The reduction in direct costs, despite higher revenue, was mainly attributable to improved operational efficiencies,
+optimization of delivery structures, and reduced dependence on external technical consultants. Consultancy expenses | |
+declined to Rs. 62.10 million compared to Rs. 81.80 million in the corresponding period last year. This reduction indicates that |
+the Company increasingly utilized internal technical resources, standardized service delivery processes, and achieved better |
+resource allocation across projects. As an IT services company, such efficiencies typically arise through automation, reusable | |
+technology frameworks, stronger in-house capabilities, and better contract execution models. |
+Administrative expenses increased to Rs. 37.59 million from Rs. 24.43 million, mainly due to expansion in business operations,
+increased corporate activities, and inflationary impacts on overhead costs. Finance costs rose to Rs. 16.74 million compared
+to Rs. 3.23 million in the comparative period, reflecting changes in funding structure and increased utilization of financing
+facilities.
+The Company also recorded a reversal of impairment allowance for expected credit losses amounting to Rs. 10.88 million,
+which further strengthened profitability during the period. |
+As a result of above factors, the Company recorded a profit after tax of Rs. 282.976 million compared to Rs. 93.271 recorded
+during the corresponding period last year.
+Earnings per share:
+Basic earnings per share for the period stands at Rs. 2.94 as compared to Rs. 9.46 in the corresponding period last year. The
+reduction in earnings per share is attributable to the significant increase in the weighted average number of ordinary shares |
+following the issuance of 97,961,500 ordinary shares pursuant to the Scheme of Arrangement / reverse merger transaction, |
+and does not reflect any deterioration in profitability.
+Capital structure: |
+During the reporting period, the Company issued 97,961,500 ordinary shares as consideration for the merger transaction |
+Consequently, the issued share capital of the Company increased from 9,860,000 ordinary shares to 107,821,500 ordinary
+shares of Rs. 10 each. This strategic transaction is expected to strengthen the Company's long-term growth platform, enhance
+scale, and create value for shareholders. |
+Summary of operating results is presented as below: |
+Nine months ended Nine months ended |
+March 31, 2026 March 31, 2025
+Rupees Rupees |
+Revenue 423,936,530 247,745,123 |
+Gross Profit 321,094,287 121,694,313 |
+Finance Cost 16,742,994 3,230,858
+Profit before income taxes 288,306,717 93,804,667 |
+Profit after income taxes 282,976,383 93,270,582
+_Earnings per share (Rupees) [2 eae 9.46 |
+! Scanned with |
+| ics] CamScanner’|
+[[PDFPAGE 5]]
+: Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 6]]
+Interim Financial Report | March 31, 2026 =
+AebipEAs — |
+Moly
+ett testi Lea Sis nd 7920268131 Se Gn RAL ey ee SMS |
+| eH E BEVEL ST
+| ELS |
+Subse aS AAI SE Supe Sot AS MOL Holl ca Sl IUnL 17H 20266.431
+Sasi sifb247 18 g fora St LB Sue 1B AD3. 9404 TNod nee U4 FL Ale enh Lt |
+psa th hora ye Lt ar sbi tithe boner, kis, -< V6 SL ial 1.1
+cine oS Use TASCLL own £ eau!
+FE Po 1126.08 prea si 2 LAL nee 1102.84 Sn Foilertoior£ Evi tdsT
+49.176 CUS see 114 121.69 SEL Eerie sie 321.096 USE KEL SSH UWE Ce
+| Wi 875.7 Sorel
+| SHES Aig, ME Uggs hubs LWP rr oet tebe ilorn Led vidal
+| So Abid Fe Vrt Soyih 2c tet B02 LheL ne nctto2.10 A hoes be
+| LPS SOA MS 4 BSH Me BIH SI LL aN babe AL Sark typ PIF bash 36
+| ne On M2 Lao IH Sbea Haste le bth SEAR IAI bio
+UL bE IROL SN BARS SEL 182443 WELL ne si 37.59 Sore biG el |
+a Lith tA Lin Fe 193.237 tes bP Re Sree 11F16.74 Sox APG etL SelB
+2 UU iL ee
+Pap ttrol eae VLG Se 0.88 CaS eS ieee Ete ,erL ey
+BL 93.271 quiea side Le Mee suo282. 9760 Sd HEL Wi ae
+bsi75
+| WL ISL POLO GS 19 M6 hea se T Ge Sue 12.940 OL Leu
+| STREP Er SH sl LELIIE £7 097,961,5003L 2p tise Ine Livi
+tre
+| sb30bely
+. 77749,860,000 UF Pile REL Lvl 797,961 S00KNE VE r27h MyLcahiy,
+PE 6 tbe d G2 bu LOSING Hye eNO POS Pn t26107, 821,500 Lore
+| brebuete Ng tl Lut Ad Li
+|
+|
+if
+i
+@ CamScanner’
+[[PDFPAGE 7]]
+|
+MEO iTANZ
+eitur bts
+202A te Pe a sols 20266 AB1sA2 Pe a Soh J
+247,745,123 zz
+121,694,313 dint
+(3,230,858) Hise
+93,804,667 Finke
+93,270,582 Fiabe
+i.
+SU rec gb
+edi SCIOFS Pla Ath ttl CIPI SL WOEGIL Moll ony,
+L5 MAL wi Kiet ld MH ubrebprisr he 6b itahecy WAle AMot
+Bab spp SIL Fle Ve 26 Pe PAL Gr Sel KewcF
+Bnet CA piiicthr® le oun/ Nite sbs Mest bI AK WL ote3
+2 wp ” a A ¢ ° AKL yy eee
+Gh nL PAG Sletten tot ecds eke Dnt Re iLL Sait)
+eH FOL Dit £ te i itt uth Biih
+5} S 7 bl sie 2% ¥ mie - ff i i “2 “id
+etl, AC bil HEA ST fhe WIRE st et PCE LIL
+VAs uxt
+} ewe Gath
+|
+Puc Jirur
+(AEE ag) (i)
+|
+|
+|
+|
+| © CamScanner’
+[[PDFPAGE 8]]
+: Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 9]]
+MO iTANZ
+AS AT 31 MARCH 2026
+Un-Audited Audited
+RUPEES RUPEES
+Note 31-Mar-26 30-Jun-25
+EQUITY AND LIABILITIES
+|
+EQUITY |
+| Authorized share capital 1,200, 000,000 1,200,000,000 |
+Issued share capital 7h 1,078,215,000 98,600,000 |
+Shares to be issued under scheme of arrangement - 76,324,000
+Discount on issue of ordinary shares (1,001,391,000) (98,100,000) |
+Reserve on merger (116,045,831) (116,045,831)
+Share deposit money 150,964,100 a
+Retained earnings 948,839,067 665,862,684
+TOTAL EQUITY 1,060,581,336 626,640,853 |
+LIABILITIES
+| NON-CURRENT LIABILITIES
+Employees retirement benefits 2,973,446 4,411,746
+2,973,446 4,411,746 |
+CURRENT LIABILITIES
+Trade and other payables 154,476,379 195,283,006 |
+Short term borrowings 89,113,322 97,950,501 | |
+| Accrued interest 4,313,820 4,452,803
+Income tax payable 5,047,393 4,423,205 }
+252,950,914 302,109,515
+CONTINGENCIES AND COMMITMENTS 8 | |
+TOTAL EQUITY AND LIABILITIES 1,316,505 696 933,162, 114 |
+|
+The annexed notes from 1 to 17 form an integral part of these condensed interim finanical statements |
+|
+|
+|
+CHIEF EXECUTI ICER ’ DIRECTOR CHIEF FINANCIAL OFFICER |
+Scanned with |
+| @ CamScanner’
+[[PDFPAGE 10]]
+|
+Interim Financial Report | March 31, 2026 09 ae ae
+AS AT 31 MARCH 2026
+Un-Audited Audited
+RUPEES RUPEES
+Note 31-Mar-26 30-Jun-25 |
+ASSETS
+NON-CURRENT ASSETS |
+Property and equipment 9 3,800,831 1,764,976 |
+Intangible assets 49,671,696 58,437,289 |
+| Long term deposits 1,231,650 1,231,650
+Deferred taxation 76,619,541 76,619,541
+131,323,718 138,053,456
+CURRENT ASSETS
+|
+Trade receivables 1,129,122,116 748,835,856 |
+Deposits and prepayments 33,783,334 9,069,790 |
+Advances and other receivables 13,732,522 9,323,748
+Income tax refundable/adjustable 863,162 892,142 |
+Cash and bank balances 7,680,844 26,987,122 |
+1,185,181,978 795,108,658 |
+TOTAL ASSETS 1,316,505, 696 933,162,114
+The annexed notes from 1 to 17 form an integral part of these condensed interim finanical statements |
+| |
+|
+| |
+|
+|
+}
+|
+|
+. ‘
+| HIEF EXE ke DIRECTOR CHIEF FINANCIAL OFFIC!
+Scanned with |
+‘8 CamScanner™
+[[PDFPAGE 11]]
+ME iTANZ
+|
+|
+|
+
+FOR THE NINE MONTHS PERIOD ENDED 31 MARCH 2026
+Un-Audited Un-Audited Un-Audited Un-Audited
+RUPEES RUPEES RUPEES RUPEES
+Nine-months period ended Three-months period ended
+Note 31-Mar-26 31-Mar-25 31-Mar-26 31-Mar-25
+[restated] [restated]
+Revenue from contracts with customers ~-net 10 423,936,530 247,745,123 181,182,500 126,652,136
+Direct cost (102,842,243) (126,050,810) (41,085,025) (92,537,082) |
+——— |
+Gross profit 321,094,287 121,694,313 140,097,475 34,115,054 |
+|
+|
+Other income/(expenses) - net 9,884,502 (227,983) 4,891,702 (227,983)
+Administrative expenses (37,592,420) (24,430,805) (19,028,560) (7,011,571)
+R | of tall fi
+‘eversal o} Impairment allowance for 10,882,372 " 2,500,000 . }
+expected credit losses |
+Operating profit 304,268,741 97,035,525 128,460,617 26,875,500
+|
+Finance cost (16,742,994) (3,230,858) (8,980,756) 889,285
+Profit before levies and income taxes 287,525,747 93,804,667 119,479,861 27,764,785 |
+Provision for levies 780,970 - 1,317,436 147,318
+Profit before income taxes 288,306,717 93,804,667 120,797,297 27,912,603
+|
+Provision for income taxes (5,330,334) (534,085) 204,020 (534,085) |
+Profit after income taxes 282,976,383 93,270,582 121,001,317 27,378,518 |
+Basic/restated earnings per share 11 2.94 9.46 1.12 2.78 |
+The annexed notes from 1 to 17 form an integral part of these condensed interim finanical statements
+|
+|
+|
+| |
+|
+. \ \
+-—
+CHIEF EXECUTIVE OFFICER + DIRECTOR CHIEF FINANCIAL OFFICER
+t
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 12]]
+|
+|
+Interim Financial Report | March 31, 2026 144 aaa |
+FOR THE NINE MONTHS PERIOD ENDED 31 MARCH 2026
+Un-Audited —Un-Audited Un-Audited Un-Audited
+RUPEES RUPEES RUPEES RUPEES
+Nine-month period ended Three-month period ended
+[restated] [restated] |
+|
+Profit after income taxes 282,976,383 93,270,582 121,001,317 27,378,518
+Other comprehensive income:
+Items that will not be reclassified subsequently to profit or loss - - - oa
+Items that may be reclassified subsequently to profit or loss - - - -
+Other comprehensive income after income taxes - - - -
+Total comprehensive income 282,976,383 93,270,582 121,001,317 27,378,518
+The annexed notes from 1 to 17 form an integral part of these condensed interim finanical statements
+|
+|
+|
+‘
+ACU
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFIC
+! Scanned with |
+| @ CamScanner’
+[[PDFPAGE 13]]
+a . |
+ME iTANZ
+i 2 Weebl tn. ime te a te ae ci cmanmiea
+Issued issued under Discount
+ordinary scheme of on issue of Reserveon Share Deposit Retained Total
+share capital arrangement —_ ordinary shares merger money earnings equity
+____ Rupees __—Rupees_ Rupees Rupees Rupees Rupees Rupees
+[restated)
+Balance as at 02 July 2024 - [Audited] 98,600,000 76,324,000 (98,100,000) (116,045,831) : 320,497,907 281,276,076
+Total comprehensive income for the period
+Profit after income taxes 93,270,582 |
+Other comprehensive loss after income taxes : |
+C : 5 : . 93,270,582 93,270,582 |
+Other transactions : 5 ‘ f 3 : |
+Balance as at 31 March 2025 - [Un-audited] 98,600,000, _ 76,324,000 (98,100,000) __ (116,045,833) = 413,768,489 374,546,558 |
+|
+Balance as at 01 April 2025 98,600,000 76,324,000 (98,100,000) (116,045,831) . 413,768,489 374,546,658
+Total comprehensive income for the period
+Profit after income taxes
+Other comprehensive loss after income taxes
+: 6 : ; : 252,094,195 252,094,195
+Other transactions : : c * : a
+Balance as at 30 June 2025 - [Audited] 98,600,000 _ 76,324,000 (98,100,000) (116,045,831) - 665,862,684 526 640,553 |
+Balance as at 01 July 2025 98,600,000 76,324,000 (98,100,000) (116,045,831) : 665,862,684 626,640,853
+Jotal comprehensive income for the period
+Profit after income taxes
+Other comprehensive loss after income taxes
+: : : : : 282,976,383 282,976,383 |
+Other transactions |
+Issuance of shares under scheme of arrangement 979,615,000 (903,291,000) |
+979,615,000 (76,324,000) (903,291,000) : 150,964,100 : 150,964,100 |
+Balance as at 31 March 2026 - [Un-audited] 1,078,215,000 : {2,001,391,000) (116,045,831) 150,968,100 948,839,067 4,060.583.336
+|
+The annexed notes from 1 to 17 form an integral part of these condensed interim finanical statements |
+|
+Ca E
+4 ‘
+Zs ( Xx — Arca lev!
+CHIEF EXECUTIVE OFFICER DIRECTOR CHIEF FINANCIAL OFFICER
+: Scanned with |:
+‘(J CamScanner’:
+[[PDFPAGE 14]]
+Interim Financial Report | March 31, 2026 [139 Sr
+]
+|
+(UN-AUDITED) |
+FOR THE NINE MONTHS PERIOD ENDED 31 MARCH 2026
+Un-Audited Un-Audited |
+RUPEES RUPEES |
+31-Mar-26 31-Mar-25 |
+[restated] |
+CASH FLOWS FROM OPERATING ACTIVITIES
+|
+Profit before income taxes 288,306,717 93,804,667
+Adjustments for non-cash and other items 3,635,960 17,198,599
+Cash generated from operations before working capital changes “291,942,677 ‘111,003,266
+Changes in working capital (427,747,028) (104,274,549)
+Cash (used in)/ generated from operations (135,804,351) 6,728,717
+Payments for: |
+Interest on borrowings (14,058,841) (5,310,279)
+Employees retirement benefit (1,438,300) =
+Income taxes and levies under ITO, 2001 (7,617,592) (139,294)
+Net cash (used in)/generating from operating activities (158,919,084) 1,279,144
+CASH FLOWS FROM INVESTING ACTIVITIES |
+Purchase of property and equipment (1,368,833) |
+Proceeds from disposal of property and equipment 940,524 |
+Net cash used in investing activities (2,514,115) (428,309) |
+CASH FLOWS FROM FINANCING ACTIVITIES |
+Share deposit money received 150,964,100 -
+Net decrease in short term borrowings (8,837,179) (781,132) |
+Net cash generated from/(used in) financing activities 142,126,921 (781,132)
+(DECREASE)/INCREASE IN CASH AND CASH EQUIVALENTS (19,306,278) 69,703
+CASH AND CASH EQUIVALENTS AT BEGINNING OF THE PERIOD 26,987,122 35,267
+CASH AND CASH EQUIVALENTS AT END OF THE PERIOD 7,680,844 104,970
+The annexed notes from 1 to 17 form an integral part of these condensed interim finanical statements
+f ‘
+po ¥
+CHIEF EX! IVE OFFICER DIRECTOR CHIEF FINANCIAL OFFIC
+Scanned with
+: {J CamScanner
+[[PDFPAGE 15]]
+EIN iTANZ
+FOR THE NINE MONTHS PERIOD ENDED 31 MARCH 2026
+1 LEGAL STATUS AND OPERATIONS
+ITANZ Technologies Limited (formerly, Zahur Cotton Mills Limited) [‘the Company'] was incorporated under the
+repealed Companies Act, 1913 Ordinance, 1984 on 21 April 1990. The Company isa ‘Public Company Limited by Shares’
+and is listed on Pakistan Stock Exchange Limited. The principal activity of the Company is manufacturing and sale of
+greige fabric. Consequently the principal line of business has been amended to include rendering/providing
+consultancy services in the field of Information Technology (IT) and IT enabled services including software
+development, installation and implementation and other IT related supplies and services. |
+1.1 Location of business unit
+Registered Office 623-B, PCSIR, Phase II, Lahore, Pakistan.
+a a tl Die Rea nad lie act en |
+2 BASIS OF PREPARATION |
+The interim financial statements are un-audited and has been presented in condensed form and do not include all the
+information as is required to be provided ina full set of annual financial statements. These interim financial statements
+should be read in conjunction with the audited financial statements of the Company for the year ended June 30, 2025.
+The comparative condensed interim statement of financial position as at June 30, 2025 and the related notes to the
+interim financial statements are based on audited financial statements. The comparative condensed interim statement
+of profit or loss, condensed interim statement of comprehensive income, condensed interim statement of cash flows,
+condensed interim statement of changes in equity and related notes to the condensed interim financial statements for
+the nine month period ended March 31, 2025 are based on unaudited, interim financial statements. The condensed
+interim statement of profit or loss and condensed interim statement of comprehensive income for the quarter ended
+March 31, 2026 and March 31, 2025 are neither audited nor reviewed.
+| 2.1 Statementof compliance
+| These condensed interim financial statements have been prepared in accordance with the accounting and reporting
+standards as applicable in Pakistan for interim financial reporting. The accounting and reporting standards as applicable
+in Pakistan for interim financial reporting comprises of:
+- International Accounting Standard 34 - Interim Financial Reporting, issued by International Accounting Standards
+Board [IASB] as notified under the Companies Act, 2017; and |
+- Provisions of and directives issued under the Companies Act, 2017 |
+Where the provisions of and directives issued under the Companies Act, 2017 differ with the requirements of [AS 34, the |
+provisions of and directives issued under the Companies Act, 2017 have been followed. |
+|
+2.2 Basis of measurement
+| These financial statements have been prepared on the historical cost basis except for the following items, which are |
+| measured on an alternative basis as at the reporting date. |
+| | |
+} | Items Measurement basis |
+|
+| Financial liabilities Amortized cost |
+Employees retirement benefits Present value |
+Financial assets Amortized cost |
+' i =
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 16]]
+Interim Financial Report | March 31, 2026
+2.3 Critical accounting judgements and key sources of estimation uncertainty
+The preparation of condensed interim financial statements requires management to make judgments, estimates and
+assumptions that affect the application of accounting policies and the reported amounts of assets, liabilities, income
+and expenses. The estimates and associated assumptions and judgments are based on historical experience and various
+other factors that are believed to be reasonable under the circumstances, the result of which forms the basis of making
+| judgments about carrying values of assets and liabilities that are not readily apparent from other sources. Subsequently,
+| actual results may differ from these estimates. Estimates and underlying assumptions are reviewed onan ongoing basis.
+| Revisions to accounting estimates are recognized in the period in which the estimate is revised and in any future periods
+affected.
+3 PRESENTATION CURRENCY
+These condensed interim financial statements have been prepared in Pak Rupees which is the Company's functional
+currency. The amounts reported in these financial statements have been rounded to the nearest Rupees unless
+specified otherwise.
+4 DATE OF AUTHORIZATION FOR ISSUE
+These interim financial statements have been approved by the Board of Directors of the Company and authorized for
+| issue on April 22, 2026.
+| a, RESTATEMENT OF PRIOR PERIOD ERRORS AND COMMON CONTROL TRANSACTION
+"During the year ended 30 June 2025, the Company identified certain prior period errors and also reassessed the
+accounting treatment of a common control transaction (reverse merger). These matters were fully addressed and
+disclosed in the audited financial statements of the Company for the year ended 30 June 2025 in accordance with IAS 8
+(‘Accounting Policies, Changes in Accounting Estimates and Errors']."
+Accordingly, the comparative figures presented in these condensed interim financial statements have been restated.
+5.1 Priorperiod errors
+The prior period errors principally related to:
+- recognition of interest expense on short-term borrowings on a cash basis instead of the accrual basis;
+- understatement of provision for levies and income taxes due to incorrect adjustment of refundable/adjustable tax
+balances;
+~ overstatement of trade and other payables and corresponding expenses arising from duplicate recording of a
+supplier invoice; and
+- non-recognition of employees’ retirement benefit obligations for certain employees not Participating in the
+provident fund scheme.
+|
+| These errors have been corrected retrospectively and the impact thereof has been incorporated in the comparative
+figures presented in these condensed interim financial statements.
+|
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 17]]
+ME iTANZ
+5.2 Common Control Transaction (Reverse Merger)
+
+Pursuant to the scheme of arrangement sanctioned by the Honourable Lahore High Court, the Company had previously
+
+recognized the common control transaction, in the financial statements as at 31 March 2025, on a date other than the
+
+effective date of the scheme. However, in accordance with the requirements of S.R.O. 53(I)/2022, the transaction has
+now been accounted for from the date on which control over the net assets was effectively obtained, i.e. 01 October
+
+2023.
+
+Accordingly, the financial information of prior periods has been restated to include the pre-combination results and
+| financial position of ITANZ Technologies (Private) Limited [‘Accounting acquirer but legal acquiree' as per para B19 of
+| IFRS 3 (‘Business Combinations')] from the effective date of the transaction.
+
+Further, while accounting for the common control transaction, a material error was identified in the prior period
+
+financial statements of the transferred entity relating to the accounting treatment of vehicles obtained under Shirkat-
+
+ul-Milk cum ljarah arrangements. These arrangements had previously been incorrectly recognized as right-of-use assets
+| and lease liabilities under IFRS 16 ['Leases’].
+| The Company has corrected this treatment in accordance with IFAS 2 ['Ijarah'], whereby such arrangements are
+| accounted for as operating leases and the related Ujrah (rental) payments are recognized as an expense over the lease
+term ona systematic basis.
+
+Asa result, the carrying amounts of the net assets acquired under the common control transaction have been adjusted
+
+to reflect their corrected values at the effective date, and the comparative financial information has been restated
+
+accordingly.
+6 SIGNIFICANT ACCOUNTING POLICIES AND ESTIMATES
+
+The accounting policies and the methods of computation adopted in the preparation of these condensed interim
+
+financial statements are the same as those applied in the preparation of the annual audited financial statements of the
+
+Company for the year ended June 30, 2025.
+
+xf ISSUED ORDINARY SHARE CAPITAL
+
+During the reporting period, the Company has issued 97,961,500 ordinary shares to the shareholders of ITANZ as
+
+consideration for the merger. Pursuant to this issuance, the Company's issued ordinary share capital has been increased
+
+from 9,860,000 ordinary shares to 107,821,500 ordinary shares of Rs. 10 each.
+
+The issued ordinary share capital of the Company is as follows:
+
+Un-Audited Audited Un-Audited Audited
+| SHARES SHARES RUPEES RUPEES
+31-Mar-26 30-Jun-25 31-Mar-26 30-Jun-25
+107,821,500 9,860,000 Ordinary shares of Rs. 10 each 1,078,215,000 98,600,000
+| 107,821,500, __9,860,000_ —1,078,215,000_ __ 98,600,000
+|
+}
+j
+= EE
+ke TR A TREE GET TT A A RE ET MTSE Teo EONeMT LN
+! Scanned with |
+| @ CamScanner’
+[[PDFPAGE 18]]
+Interim Financial Report | March 31,2026 x_n
+8 CONTINGENCIES AND COMMITMENTS
+8.1 Contingencies
+8.1.1 Guarantees issued by banking companies on behalf of the Company outstanding as at the reporting date are as follows:
+Un-Audited Audited
+RUPEES RUPEES
+31-Mar-26 30-Jun-25
+Bank guarantees 33,361,950 8,450,277 |
+) ee eee
+8.1.2 There is no change in other contingencies as disclosed in notes to financial statements for the year ended June 30, 2025. |
+8.2. Commitments
+| 8.2.1 Commitments under ijarah contracts
+The amount of ujrah payments for ijarah financing and the period in which these payments will become due are as
+follows:
+Un-Audited Audited
+RUPEES RUPEES
+31-Mar-26 30-Jun-25
+| Not later than one year 2,228,928 2,493,721
+i Later than one year and not later than five years 1,057,420 1,576,243
+Later than five years - 7 |
+| 3,286,348 4,069,964
+8.2,2 Commitments under incubation license
+| The Company has entered into an arrangement with International Center of Chemical and Biological Sciences ["ICCBS']
+| whereby ICCBS has provided the Company office space against incubation licence fee. Incubation license fee is payable
+| monthly in advance. Commitments for payments in future periods under the incubation fee license agreement are as |
+follows: )
+Un-Audited Audited
+RUPEES RUPEES
+| 31-Mar-26 30-Jun-25 |
+|
+| Not later than one year 1,353,000 478,500 |
+| Later than one year and not later than five years - :
+1,353,000 478,500
+| 8,2.3 There is no change in other commitments as disclosed in notes to financial statements for the year ended June 30,
+2025,
+|
+|
+|
+|
+|
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 19]]
+GEE iTANZ
+Un-Audited Audited
+RUPEES RUPEES
+31-Mar-26 30-Jun-25
+9 PROPERTY AND EQUIPMENT
+Net book value at the beginning of the period/year 1,764,976 1,674,959
+Additions during the period/year
+Furniture and fixtures 340,515 88,000
+Computer hardware and equipment 2,173,600 541,408 |
+| 2,514,115 629,408
+|
+Net book value of assets disposed off during the period/year - (1,172,424)
+Depreciation charge for the period/year (478,260) (539,391) |
+Net book value at the end of the period/year 3,800,831 1,764,976
+|
+10 REVENUE FROM CONTRACTS WITH CUSTOMERS - NET
+|
+|
+Un-Audited Un-Audited Un-Audited Un-Audited |
+RUPEES RUPEES RUPEES RUPEES |
+Nine-month period ended Three-month period ended |
+31-Mar-26 31-Mar-25 31-Mar-26 31-Mar-25
+[restated] [restated]
+Gross Revenue 425,344,910 254,977,112 177,520,714 133,545,125
+Less: Sales Tax (1,408,380) (7,231,989) 3,661,786 (6,892,989)
+423,936,530 247,745,123 181,182,500 126,652,136
+11 BASIC/RESTATED EARNINGS PER SHARE |
+|
+Un-Audited Un-Audited Un-Audited = Un-Audited
+RUPEES RUPEES RUPEES RUPEES
+Nine-month period ended Three-month period ended
+31-Mar-26 31-Mar-25 31-Mar-26 31-Mar-25 |
+[restated] [restated] |
+Earnings
+Profit attributable to ordinary shareholders 282,976,383 93,270,582 121,001,317 27,378,518 |
+Shares |
+Weighted average number of ordinary |
+shares outstanding during the period _No. of shares 96,380,741 9,860,000 107,821,500 9,860,000
+Basic / restated earnings per share Rupoos 2.94 9.46 1.12 2.78
+12 TRANSACTIONS AND BALANCES WITH RELATED PARTIES
+Related parties from the companies perspective comprise associated companies and key management personnel. Key
+management personnel are those persons having authority and responsibility for planning, directing and controlling
+the activities of the Company, directly or indirectly, and includes the Chief Executive and Directors of the Company.
+The Company continues to have a policy whereby all transactions with related parties entered into in the ordinary
+course of business are carried out on commercial terms and conditions which are equivalent to those prevailing in an
+arm's length transaction except for short term borrowings, advances payable, office, utility, director's and chief
+executive's remuneration. Detail of transactions with related parties during the reporting period are as follows:
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 20]]
+Interim Financial Report | March 31, 2026 ial
+12.1 Transactions with related parties |
+Un-audited Audited
+RUPEES RUPEES
+31-Mar-26 30-Jun-25
+|
+There were no transactions with the related party during the reporting period except as follows: |
+Nature of relationship Nature of transactions
+Associated companies es AS YEUE COT CONES sme E ees eed O Ls 2s2
+Key management personnel es HOMUNeration and othe Benet Ss cele seca
+12.2 Balances with related parties
+Un-audited Audited
+RUPEES RUPEES
+pmeneeee} ors Se er
+Nature of relationship Nature of balance
+Trade receivables ——1129,122,116_ __748,835,856
+Associated companies Advances payable 746,625 746,625
+Advances payable es LOR SO
+Short term borrowings 25,950,501 25,950,501
+Key management personnel Short term employee benefits payable 5,799,152 5,799,152
+13. FINANCIALRISK MANAGEMENT AND FAIR VALUES
+The Company's financial risk management objectives and policies are consistent with those disclosed in the annual
+financial statements for the year ended June 30, 2025S. There is no change in the nature and corresponding hierarchies
+of fair value levels of financial instruments from those as disclosed in the audited financial statements of the Company
+for the year ended June 30, 2025.
+14 EVENTS AFTER THE REPORTING PERIOD
+There were no material adjusting or non-adjusting events after the reporting period that require adjustment to, or
+disclosure in, these condensed interim financial statements for the nine months period ended March 31, 2026 in
+accordance with IAS 10 — Events after the Reporting Period.
+! Scanned with |
+‘(J CamScanner’:
+[[PDFPAGE 21]]
+|
+|
+SET iTANZ |
+15 FINANCIALINSTRUMENTS
+The carrying amounts of the Company's financial instruments as at the reporting date are as follows:
+Un-Audited Audited |
+RUPEES RUPEES
+31-Mar-26 30-Jun-25
+15.1 Financial liabilities |
+Financial liabilities at amortized cost
+Trade creditors 70,255,140 48,867,657 |
+Due to related parties 1,373,927 1,373,927
+Accrued liabilities 22,028,476 42,893,412
+Provident fund payable 10,625,305 19,365,342
+Audit fee payable 400,000 1,570,000
+Other payables 10,914,900 10,914,900 | |
+Short term borrowings 89,113,322 97,950,501
+204,711,070 _ 222,935,739
+|
+15.2 Financial assets
+Cash in hand 6,339 6,905
+|
+Financial assets at amortized cost
+Long term deposits 1,231,650 1,231,650
+Trade receivables 1,129,122,116 748,835,856
+Security deposits 33,725,588 8,813,915 |
+Advances to employees 2,775,779 1,506,074 |
+Other receivables 4,580,570 2,832,000 |
+Cash at bank 7,674,505 26,980,217 |
+1,179,110,208 790,199,712 |
+16 GENERAL
+|
+Comparative figures have been rearranged and reclassified, where necessary, for the purpose of comparison. However,
+there were no significant reclassifications during the period.
+17. OTHERS
+There are no other significant activities since June 30, 2025 affecting the condensed interim financial statements.
+\
+a \
+Cn:
+EX’ FICER DIRECTOR CHIEF FINANCIAL OFFICER
+Scanned with |
+‘(J CamScanner’:
+
