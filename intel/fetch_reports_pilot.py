@@ -20,13 +20,13 @@ def now():
     return datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%MZ")
 
 
-def dl(url, tries=4):
+def dl(url, tries=6):
     last = None
     for a in range(tries):
         try:
             time.sleep(1.0)
             r = requests.get(url, headers=UA, timeout=240)
-            if r.status_code in (429, 503):
+            if r.status_code in (429, 502, 503, 504):
                 time.sleep(10 * (a + 1)); continue
             return r
         except Exception as e:  # noqa
