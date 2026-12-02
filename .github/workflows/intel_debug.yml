@@ -24,7 +24,8 @@ jobs:
           import fetch_reports_pilot as f
           for item in "${{ github.event.inputs.urls }}".split(","):
               n, u = item.split("=", 1)
-              r = f.dl(u); txt, pages, ocr, sp = f.to_text(r.content)
+              r = f.dl(u); print(n, 'HTTP', r.status_code, r.headers.get('content-type'), len(r.content), r.content[:120])
+              txt, pages, ocr, sp = f.to_text(r.content)
               open(f"state/intel_debug/{n}.txt", "w").write(txt); print(n, pages, ocr, len(txt))
           PY
       - run: |
