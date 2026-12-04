@@ -1,0 +1,21 @@
+name: Intel get file
+on:
+  workflow_dispatch:
+    inputs:
+      name: {description: "file name", required: true}
+      url: {description: "url", required: true}
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p state/intel_debug
+          curl -sSL -A "Mozilla/5.0" -o "state/intel_debug/${{ github.event.inputs.name }}" -w "%{http_code} %{size_download}\n" "${{ github.event.inputs.url }}"
+          ls -la state/intel_debug | tail -3
+      - run: |
+          git config user.name "psx-bot"; git config user.email "bot@users.noreply.github.com"
+          git add state/intel_debug; git commit -m "getfile" || true
+          for i in 1 2 3 4 5; do git pull --rebase -q && git push -q && break || sleep 10; done
