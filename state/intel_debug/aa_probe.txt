@@ -1,0 +1,145 @@
+GET https://www.askanalyst.com.pk/ 200 1150529
+GET https://www.askanalyst.com.pk/market 200 1151089
+GET https://www.askanalyst.com.pk/sitemap 404 20903
+GET https://www.askanalyst.com.pk/sitemap.xml 200 658
+GET https://www.askanalyst.com.pk/databank 200 25667
+GET https://www.askanalyst.com.pk/data-bank 404 20903
+GET https://www.askanalyst.com.pk/data_bank 404 20903
+GET https://www.askanalyst.com.pk/sector 404 20903
+GET https://www.askanalyst.com.pk/sectors 404 20903
+GET https://www.askanalyst.com.pk/macro 404 20903
+GET https://askanalyst.com.pk/ 200 1150529
+GET https://askanalyst.com.pk/market 200 1151089
+GET https://askanalyst.com.pk/sitemap 404 20903
+GET https://askanalyst.com.pk/sitemap.xml 200 658
+GET https://askanalyst.com.pk/databank 200 25667
+GET https://askanalyst.com.pk/data-bank 404 20903
+GET https://askanalyst.com.pk/data_bank 404 20903
+GET https://askanalyst.com.pk/sector 404 20903
+GET https://askanalyst.com.pk/sectors 404 20903
+GET https://askanalyst.com.pk/macro 404 20903
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/1bgh9f3p6e565.css
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/0gn4zhc1lrvzg.css
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/0802j7bvs5lf6.css
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/17fx44nb2uvrv.css
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/0dgjbufckwot6.css
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/2bjt5ykl4679o.css
+LINK https://www.askanalyst.com.pk/ -> /_next/static/chunks/2iho8jepmwwua.js
+LINK https://www.askanalyst.com.pk/ -> /ask-favicon.svg
+LINK https://www.askanalyst.com.pk/ -> /favicon.ico?favicon.2npt-isws3flh.ico
+LINK https://www.askanalyst.com.pk/ -> /market
+LINK https://www.askanalyst.com.pk/ -> /sitemap
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/1bgh9f3p6e565.css
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/0gn4zhc1lrvzg.css
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/0802j7bvs5lf6.css
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/17fx44nb2uvrv.css
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/0dgjbufckwot6.css
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/2bjt5ykl4679o.css
+LINK https://www.askanalyst.com.pk/market -> /_next/static/chunks/2iho8jepmwwua.js
+LINK https://www.askanalyst.com.pk/market -> /ask-favicon.svg
+LINK https://www.askanalyst.com.pk/market -> /favicon.ico?favicon.2npt-isws3flh.ico
+LINK https://www.askanalyst.com.pk/market -> /market
+LINK https://www.askanalyst.com.pk/market -> /sitemap
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/1bgh9f3p6e565.css
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/0gn4zhc1lrvzg.css
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/0802j7bvs5lf6.css
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/17fx44nb2uvrv.css
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/0dgjbufckwot6.css
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/2bjt5ykl4679o.css
+LINK https://www.askanalyst.com.pk/databank -> /_next/static/chunks/2iho8jepmwwua.js
+LINK https://www.askanalyst.com.pk/databank -> /ask-favicon.svg
+LINK https://www.askanalyst.com.pk/databank -> /favicon.ico?favicon.2npt-isws3flh.ico
+LINK https://www.askanalyst.com.pk/databank -> /market
+LINK https://www.askanalyst.com.pk/databank -> /sitemap
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/1bgh9f3p6e565.css
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/0gn4zhc1lrvzg.css
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/0802j7bvs5lf6.css
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/17fx44nb2uvrv.css
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/0dgjbufckwot6.css
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/2bjt5ykl4679o.css
+LINK https://askanalyst.com.pk/ -> /_next/static/chunks/2iho8jepmwwua.js
+LINK https://askanalyst.com.pk/ -> /ask-favicon.svg
+LINK https://askanalyst.com.pk/ -> /favicon.ico?favicon.2npt-isws3flh.ico
+LINK https://askanalyst.com.pk/ -> /market
+LINK https://askanalyst.com.pk/ -> /sitemap
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/1bgh9f3p6e565.css
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/0gn4zhc1lrvzg.css
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/0802j7bvs5lf6.css
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/17fx44nb2uvrv.css
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/0dgjbufckwot6.css
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/2bjt5ykl4679o.css
+LINK https://askanalyst.com.pk/market -> /_next/static/chunks/2iho8jepmwwua.js
+LINK https://askanalyst.com.pk/market -> /ask-favicon.svg
+LINK https://askanalyst.com.pk/market -> /favicon.ico?favicon.2npt-isws3flh.ico
+LINK https://askanalyst.com.pk/market -> /market
+LINK https://askanalyst.com.pk/market -> /sitemap
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/1bgh9f3p6e565.css
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/0gn4zhc1lrvzg.css
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/0802j7bvs5lf6.css
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/17fx44nb2uvrv.css
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/0dgjbufckwot6.css
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/2bjt5ykl4679o.css
+LINK https://askanalyst.com.pk/databank -> /_next/static/chunks/2iho8jepmwwua.js
+LINK https://askanalyst.com.pk/databank -> /ask-favicon.svg
+LINK https://askanalyst.com.pk/databank -> /favicon.ico?favicon.2npt-isws3flh.ico
+LINK https://askanalyst.com.pk/databank -> /market
+LINK https://askanalyst.com.pk/databank -> /sitemap
+JS files 31
+GET https://cdn.jsdelivr.net/npm/bootstrap@4.4.1/dist/css/bootstrap.min.css 200 159515
+GET https://www.askanalyst.com.pk/_next/static/chunks/095q89p398pkl.js 200 209506
+GET https://www.askanalyst.com.pk/_next/static/chunks/0cz1d0mv5g_q7.js 200 112541
+GET https://www.askanalyst.com.pk/_next/static/chunks/0fj91usqernxs.js 200 31396
+GET https://www.askanalyst.com.pk/_next/static/chunks/0wu__ignftdb7.js 200 137449
+GET https://www.askanalyst.com.pk/_next/static/chunks/14mrh2-p_w84d.js 200 54644
+GET https://www.askanalyst.com.pk/_next/static/chunks/178t-q8hgp14i.js 200 29749
+GET https://www.askanalyst.com.pk/_next/static/chunks/1cupq9qdlcu94.js 200 130299
+GET https://www.askanalyst.com.pk/_next/static/chunks/1i85pnku672-f.js 200 56391
+GET https://www.askanalyst.com.pk/_next/static/chunks/1k04u_6d14ygo.js 200 8989
+GET https://www.askanalyst.com.pk/_next/static/chunks/1tmo0t6kkiq_c.js 200 24091
+GET https://www.askanalyst.com.pk/_next/static/chunks/1tp9pgqqi1nle.js 200 28860
+GET https://www.askanalyst.com.pk/_next/static/chunks/21lbhmado-9sc.js 200 36019
+GET https://www.askanalyst.com.pk/_next/static/chunks/27jktro2p5rq9.js 200 44414
+GET https://www.askanalyst.com.pk/_next/static/chunks/2ajgogporz3r2.js 200 20970
+GET https://www.askanalyst.com.pk/_next/static/chunks/2d_-m510r55ew.js 200 76873
+GET https://www.askanalyst.com.pk/_next/static/chunks/2gsttrj6v3xtc.js 200 430683
+GET https://www.askanalyst.com.pk/_next/static/chunks/2iho8jepmwwua.js 200 6544
+GET https://www.askanalyst.com.pk/_next/static/chunks/2j8xsu149dbwl.js 200 35022
+GET https://www.askanalyst.com.pk/_next/static/chunks/2nlda8bhh5oq6.js 200 54246
+GET https://www.askanalyst.com.pk/_next/static/chunks/2p-l1meor92u_.js 200 67276
+GET https://www.askanalyst.com.pk/_next/static/chunks/2zczph6xx56n4.js 200 2558
+GET https://www.askanalyst.com.pk/_next/static/chunks/31xp9im--_oij.js 200 22934
+GET https://www.askanalyst.com.pk/_next/static/chunks/3a9-ah7_posdj.js 200 31517
+GET https://www.askanalyst.com.pk/_next/static/chunks/3br__o23lpq8e.js 200 30642
+GET https://www.askanalyst.com.pk/_next/static/chunks/3cm1og-2odaqt.js 200 27688
+GET https://www.askanalyst.com.pk/_next/static/chunks/3i1ok924cc-z_.js 200 39263
+GET https://www.askanalyst.com.pk/_next/static/chunks/3j3sfi0usd_9a.js 200 41674
+GET https://www.askanalyst.com.pk/_next/static/chunks/3jh1u-s3k0bkk.js 200 203384
+GET https://www.askanalyst.com.pk/_next/static/chunks/3jwl0ebvnwi76.js 200 23085
+GET https://www.askanalyst.com.pk/_next/static/chunks/turbopack-2m-0r3d9pkddr.js 200 10646
+KW api.askanalyst.com.pk/api/nav/company :: ['1i85pnku672-f.js']
+KW cement :: ['095q89p398pkl.js', '1cupq9qdlcu94.js', '1i85pnku672-f.js']
+KW data-bank :: ['1cupq9qdlcu94.js']
+KW databank :: ['1cupq9qdlcu94.js']
+KW dispatch :: ['0cz1d0mv5g_q7.js', '0fj91usqernxs.js', '0wu__ignftdb7.js']
+KW Dispatch :: ['0cz1d0mv5g_q7.js', '3jh1u-s3k0bkk.js']
+KW macroTask :: ['2gsttrj6v3xtc.js']
+KW sector :: ['1cupq9qdlcu94.js', '1i85pnku672-f.js', '1tp9pgqqi1nle.js']
+KW Sector :: ['1i85pnku672-f.js', '1tp9pgqqi1nle.js']
+API GET databank 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST databank 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET data-bank 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST data-bank 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET sectors 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST sectors 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET sector 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST sector 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET cement 500 '<!doctype html>\n<html class="theme-light">\n<!--\nErrorException: Undefined variable $parameter in file /home/askanalystcom/public_html/api/app/Http/Con'
+API POST cement 405 '<!doctype html>\n<html class="theme-light">\n<!--\nSymfony\\Component\\HttpKernel\\Exception\\MethodNotAllowedHttpException: The POST method is not supported'
+API GET macro 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST macro 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET indicators 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST indicators 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET sectorlist 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST sectorlist 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API GET databanklist 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
+API POST databanklist 404 '<!DOCTYPE html>\n<html lang="en">\n    <head>\n        <meta charset="utf-8">\n        <meta name="viewport" content="width=device-width, initial-scale=1"'
