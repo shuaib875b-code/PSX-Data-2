@@ -1,5 +1,5 @@
-GET https://www.askanalyst.com.pk/ 200 1150529
-GET https://www.askanalyst.com.pk/market 200 1151089
+GET https://www.askanalyst.com.pk/ 200 1151079
+GET https://www.askanalyst.com.pk/market 200 1151639
 GET https://www.askanalyst.com.pk/sitemap 404 20903
 GET https://www.askanalyst.com.pk/sitemap.xml 200 658
 GET https://www.askanalyst.com.pk/databank 200 25667
@@ -8,8 +8,8 @@ GET https://www.askanalyst.com.pk/data_bank 404 20903
 GET https://www.askanalyst.com.pk/sector 404 20903
 GET https://www.askanalyst.com.pk/sectors 404 20903
 GET https://www.askanalyst.com.pk/macro 404 20903
-GET https://askanalyst.com.pk/ 200 1150529
-GET https://askanalyst.com.pk/market 200 1151089
+GET https://askanalyst.com.pk/ 200 1151079
+GET https://askanalyst.com.pk/market 200 1151639
 GET https://askanalyst.com.pk/sitemap 404 20903
 GET https://askanalyst.com.pk/sitemap.xml 200 658
 GET https://askanalyst.com.pk/databank 200 25667
@@ -120,8 +120,8 @@ KW api.askanalyst.com.pk/api/nav/company :: ['1i85pnku672-f.js']
 KW cement :: ['095q89p398pkl.js', '1cupq9qdlcu94.js', '1i85pnku672-f.js']
 KW data-bank :: ['1cupq9qdlcu94.js']
 KW databank :: ['1cupq9qdlcu94.js']
-KW dispatch :: ['0cz1d0mv5g_q7.js', '0fj91usqernxs.js', '0wu__ignftdb7.js']
 KW Dispatch :: ['0cz1d0mv5g_q7.js', '3jh1u-s3k0bkk.js']
+KW dispatch :: ['0cz1d0mv5g_q7.js', '0fj91usqernxs.js', '0wu__ignftdb7.js']
 KW macroTask :: ['2gsttrj6v3xtc.js']
 KW sector :: ['1cupq9qdlcu94.js', '1i85pnku672-f.js', '1tp9pgqqi1nle.js']
 KW Sector :: ['1i85pnku672-f.js', '1tp9pgqqi1nle.js']
