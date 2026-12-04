@@ -5,7 +5,8 @@ H = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36
      "Origin": "https://www.askanalyst.com.pk", "Referer": "https://www.askanalyst.com.pk/"}
 A = "https://api.askanalyst.com.pk/api"
 L = requests.get(A + "/searchlist", headers=H, timeout=60).json()
-want = [x for x in L if x.get("value") and (x["value"].startswith("Cement_Dispatches_") or x["value"].strip() == "122_SPI_Cement")]
+EXTRA = {"122_SPI_Cement", "429_CPI_WPI", "431_CPI_WPI", "360_CPI_WPI", "426_CPI_WPI", "420_CPI_WPI", "463_ENERGY_OGRA", "466_ENERGY_OGRA", "461_ENERGY_OPEC", "460_ENERGY_OPEC"}
+want = [x for x in L if x.get("value") and (x["value"].startswith("Cement_Dispatches_") or x["value"].strip() in EXTRA)]
 out = {"series": {}, "fetched": datetime.datetime.utcnow().isoformat() + "Z",
        "source": "Ask Analyst Data Bank (api.askanalyst.com.pk/api/inflation), monthly; underlying: APCMA / PBS"}
 fails = []
