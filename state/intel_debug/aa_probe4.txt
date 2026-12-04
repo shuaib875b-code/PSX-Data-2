@@ -1,0 +1,94 @@
+searchlist 200 36350 [{"value":null,"label":null},{"value":"239_CPI_RCPI","label":"Accommodation Services - RCPI - Charges Index"},{"value":"332_CPI_UCPI","label":"Accommodation Services - UCPI - Charges Index"},{"value":"434_CPI_WPI","label":"Air Conditioners - WPI - Price Index"},{"value":"143_CPI_NCPI","label":"Alcoh
+n 483
+hits 95
+{'value': '420_CPI_WPI', 'label': 'Auto Tyres - WPI - Price Index'}
+{'value': '303_CPI_UCPI', 'label': 'Carpets - UCPI - Price Index'}
+{'label': 'Cement - Dispatches - Domestic - A.C. Rohri - AC - ROHRI', 'value': 'Cement_Dispatches_Domestic_19'}
+{'label': 'Cement - Dispatches - Domestic - Askari - ASKARI', 'value': 'Cement_Dispatches_Domestic_1'}
+{'label': 'Cement - Dispatches - Domestic - Attock - ACPL', 'value': 'Cement_Dispatches_Domestic_17'}
+{'label': 'Cement - Dispatches - Domestic - Bestway - BWCL', 'value': 'Cement_Dispatches_Domestic_2'}
+{'label': 'Cement - Dispatches - Domestic - Cherat - CHCC', 'value': 'Cement_Dispatches_Domestic_3'}
+{'label': 'Cement - Dispatches - Domestic - D.G.Khan - DGKC', 'value': 'Cement_Dispatches_Domestic_6'}
+{'label': 'Cement - Dispatches - Domestic - Dadabhoy - DBCI', 'value': 'Cement_Dispatches_Domestic_20'}
+{'label': 'Cement - Dispatches - Domestic - Dandot - DNCC', 'value': 'Cement_Dispatches_Domestic_4'}
+{'label': 'Cement - Dispatches - Domestic - Dewan - DCL', 'value': 'Cement_Dispatches_Domestic_5'}
+{'label': 'Cement - Dispatches - Domestic - Fauji - FCCL', 'value': 'Cement_Dispatches_Domestic_7'}
+{'label': 'Cement - Dispatches - Domestic - Fecto - FECTC', 'value': 'Cement_Dispatches_Domestic_8'}
+{'label': 'Cement - Dispatches - Domestic - Flying - FLYNG', 'value': 'Cement_Dispatches_Domestic_16'}
+{'label': 'Cement - Dispatches - Domestic - Gharibwal - GWLC', 'value': 'Cement_Dispatches_Domestic_9'}
+{'label': 'Cement - Dispatches - Domestic - INDUSTRY - INDUSTRY', 'value': 'Cement_Dispatches_Domestic_0'}
+{'label': 'Cement - Dispatches - Domestic - Javedan - JVDC', 'value': 'Cement_Dispatches_Domestic_21'}
+{'label': 'Cement - Dispatches - Domestic - Kohat - KOHC', 'value': 'Cement_Dispatches_Domestic_10'}
+{'label': 'Cement - Dispatches - Domestic - Lucky - LUCK', 'value': 'Cement_Dispatches_Domestic_11'}
+{'label': 'Cement - Dispatches - Domestic - Maple Leaf - MLCF', 'value': 'Cement_Dispatches_Domestic_12'}
+{'label': 'Cement - Dispatches - Domestic - Mustehkum - MUSTEHKUM', 'value': 'Cement_Dispatches_Domestic_13'}
+{'label': 'Cement - Dispatches - Domestic - Pakistan - PAK', 'value': 'Cement_Dispatches_Domestic_14'}
+{'label': 'Cement - Dispatches - Domestic - Pakistan Slag - PAK - SLAG', 'value': 'Cement_Dispatches_Domestic_22'}
+{'label': 'Cement - Dispatches - Domestic - Pioneer - PIOC', 'value': 'Cement_Dispatches_Domestic_15'}
+{'label': 'Cement - Dispatches - Domestic - Power - POWER', 'value': 'Cement_Dispatches_Domestic_18'}
+{'label': 'Cement - Dispatches - Domestic - Thatta - THCCL', 'value': 'Cement_Dispatches_Domestic_23'}
+{'label': 'Cement - Dispatches - Domestic - Zeal Pak - ZELP', 'value': 'Cement_Dispatches_Domestic_24'}
+{'label': 'Cement - Dispatches - Export - A.C. Rohri - AC - ROHRI', 'value': 'Cement_Dispatches_Export_19'}
+{'label': 'Cement - Dispatches - Export - Askari  - ASKARI', 'value': 'Cement_Dispatches_Export_1'}
+{'label': 'Cement - Dispatches - Export - Attock - ACPL', 'value': 'Cement_Dispatches_Export_17'}
+{'label': 'Cement - Dispatches - Export - Bestway - BWCL', 'value': 'Cement_Dispatches_Export_2'}
+{'label': 'Cement - Dispatches - Export - Cherat - CHCC', 'value': 'Cement_Dispatches_Export_3'}
+{'label': 'Cement - Dispatches - Export - D.G.Khan - DGKC', 'value': 'Cement_Dispatches_Export_6'}
+{'label': 'Cement - Dispatches - Export - Dadabhoy - DBCI', 'value': 'Cement_Dispatches_Export_20'}
+{'label': 'Cement - Dispatches - Export - Dandot - DNCC', 'value': 'Cement_Dispatches_Export_4'}
+{'label': 'Cement - Dispatches - Export - Dewan - DCL', 'value': 'Cement_Dispatches_Export_5'}
+{'label': 'Cement - Dispatches - Export - Fauji - FCCL', 'value': 'Cement_Dispatches_Export_7'}
+{'label': 'Cement - Dispatches - Export - Fecto - FECTC', 'value': 'Cement_Dispatches_Export_8'}
+{'label': 'Cement - Dispatches - Export - Flying - FLYNG', 'value': 'Cement_Dispatches_Export_16'}
+{'label': 'Cement - Dispatches - Export - Gharibwal - GWLC', 'value': 'Cement_Dispatches_Export_9'}
+{'label': 'Cement - Dispatches - Export - INDUSTRY - INDUSTRY', 'value': 'Cement_Dispatches_Export_0'}
+{'label': 'Cement - Dispatches - Export - Javedan - JVDC', 'value': 'Cement_Dispatches_Export_21'}
+{'label': 'Cement - Dispatches - Export - Kohat - KOHC', 'value': 'Cement_Dispatches_Export_10'}
+{'label': 'Cement - Dispatches - Export - Lucky - LUCK', 'value': 'Cement_Dispatches_Export_11'}
+{'label': 'Cement - Dispatches - Export - Maple Leaf - MLCF', 'value': 'Cement_Dispatches_Export_12'}
+{'label': 'Cement - Dispatches - Export - Mustehkum - MUSTEHKUM', 'value': 'Cement_Dispatches_Export_13'}
+{'label': 'Cement - Dispatches - Export - Pakistan - PAK', 'value': 'Cement_Dispatches_Export_14'}
+{'label': 'Cement - Dispatches - Export - Pakistan Slag - PAK - SLAG', 'value': 'Cement_Dispatches_Export_22'}
+{'label': 'Cement - Dispatches - Export - Pioneer - PIOC', 'value': 'Cement_Dispatches_Export_15'}
+{'label': 'Cement - Dispatches - Export - Power - POWER', 'value': 'Cement_Dispatches_Export_18'}
+{'label': 'Cement - Dispatches - Export - Thatta - THCCL', 'value': 'Cement_Dispatches_Export_23'}
+{'label': 'Cement - Dispatches - Export - Zeal Pak - ZELP', 'value': 'Cement_Dispatches_Export_24'}
+{'label': 'Cement - Dispatches - Total - A.C. Rohri - AC - ROHRI', 'value': 'Cement_Dispatches_Total_19'}
+{'label': 'Cement - Dispatches - Total - Askari  - ASKARI', 'value': 'Cement_Dispatches_Total_1'}
+{'label': 'Cement - Dispatches - Total - Attock - ACPL', 'value': 'Cement_Dispatches_Total_17'}
+{'label': 'Cement - Dispatches - Total - Bestway - BWCL', 'value': 'Cement_Dispatches_Total_2'}
+{'label': 'Cement - Dispatches - Total - Cherat - CHCC', 'value': 'Cement_Dispatches_Total_3'}
+{'label': 'Cement - Dispatches - Total - D.G.Khan - DGKC', 'value': 'Cement_Dispatches_Total_6'}
+{'label': 'Cement - Dispatches - Total - Dadabhoy - DBCI', 'value': 'Cement_Dispatches_Total_20'}
+{'label': 'Cement - Dispatches - Total - Dandot - DNCC', 'value': 'Cement_Dispatches_Total_4'}
+{'label': 'Cement - Dispatches - Total - Dewan - DCL', 'value': 'Cement_Dispatches_Total_5'}
+{'label': 'Cement - Dispatches - Total - Fauji - FCCL', 'value': 'Cement_Dispatches_Total_7'}
+{'label': 'Cement - Dispatches - Total - Fecto - FECTC', 'value': 'Cement_Dispatches_Total_8'}
+{'label': 'Cement - Dispatches - Total - Flying - FLYNG', 'value': 'Cement_Dispatches_Total_16'}
+{'label': 'Cement - Dispatches - Total - Gharibwal - GWLC', 'value': 'Cement_Dispatches_Total_9'}
+{'label': 'Cement - Dispatches - Total - INDUSTRY - INDUSTRY', 'value': 'Cement_Dispatches_Total_0'}
+{'label': 'Cement - Dispatches - Total - Javedan - JVDC', 'value': 'Cement_Dispatches_Total_21'}
+{'label': 'Cement - Dispatches - Total - Kohat - KOHC', 'value': 'Cement_Dispatches_Total_10'}
+{'label': 'Cement - Dispatches - Total - Lucky - LUCK', 'value': 'Cement_Dispatches_Total_11'}
+{'label': 'Cement - Dispatches - Total - Maple Leaf - MLCF', 'value': 'Cement_Dispatches_Total_12'}
+{'label': 'Cement - Dispatches - Total - Mustehkum - MUSTEHKUM', 'value': 'Cement_Dispatches_Total_13'}
+{'label': 'Cement - Dispatches - Total - Pakistan - PAK', 'value': 'Cement_Dispatches_Total_14'}
+{'label': 'Cement - Dispatches - Total - Pakistan Slag - PAK - SLAG', 'value': 'Cement_Dispatches_Total_22'}
+{'label': 'Cement - Dispatches - Total - Pioneer - PIOC', 'value': 'Cement_Dispatches_Total_15'}
+{'label': 'Cement - Dispatches - Total - Power - POWER', 'value': 'Cement_Dispatches_Total_18'}
+{'label': 'Cement - Dispatches - Total - Thatta - THCCL', 'value': 'Cement_Dispatches_Total_23'}
+{'label': 'Cement - Dispatches - Total - Zeal Pak - ZELP', 'value': 'Cement_Dispatches_Total_24'}
+{'value': '122_SPI_Cement', 'label': 'Cement - SPI - PKR/50 Kg'}
+{'value': '426_CPI_WPI', 'label': 'Cement - WPI - Price Index'}
+{'value': '360_CPI_WPI', 'label': 'Coal not Agglomerated - WPI - Price Index'}
+POST Month 200 {"table":[{"date2":"2026-10-31","date":"Oct-26","data":[{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"},{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"}]},{"date2":"2026-09-30","date":"Sep-26","data":[{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"},{"label":"Cement - Dispatches - Domestic","value":"0.0","h
+POST Quarter 200 {"table":[{"date2":"2026-12-31","date":"Dec-26","data":[{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"},{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"}]},{"date2":"2026-09-30","date":"Sep-26","data":[{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"},{"label":"Cement - Dispatches - Domestic","value":"0.0","h
+POST Day 200 {"table":[{"date2":"2026-10-01","date":"01\/10\/26","data":[{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"},{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"}]},{"date2":"2026-09-01","date":"01\/09\/26","data":[{"label":"Cement - Dispatches - Domestic","value":"0.0","head2":["Cement","Dispatches","Domestic"],"head":"Cement<br\/>Dispatches<br\/>Domestic"},{"label":"Cement - Dispatches - Domestic","value":
+POST Year 500 <!doctype html>
+<html class="theme-light">
+<!--
+ErrorException: Undefined variable $result in file /home/askanalystcom/public_html/api/app/Http/Controllers/ChartingtoolController.php on line 252
+
+#0 /home/askanalystcom/public_html/api/app/Http/Controllers/ChartingtoolController.php(252): Illuminate\Foundation\Bootstrap\HandleExceptions-&gt;handleError()
+#1 /home/askanalystcom/public_html/api/vendor/laravel/framework/src/Illuminate/Routing/ControllerDispatcher.php(48): App\Http\Controllers\ChartingtoolController-&gt;getInflation()
+#2 /home/askanalystcom/public_html/api/vendor/laravel/framework/
