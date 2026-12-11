@@ -22,7 +22,8 @@ def get(sym, kw, cap=300):
             try:
                 r = S.post("https://dps.psx.com.pk/announcements", data={"type": "C", "symbol": sym, "query": kw, "count": 50, "offset": off, "date_from": "", "date_to": "", "page": "annc"}, timeout=40)
                 if r.status_code == 200: break
-            except Exception: pass
+                print('HTTP', r.status_code, r.text[:200].replace(chr(10),' '), flush=True)
+            except Exception as e: print('ERR', e, flush=True)
             time.sleep(2 + t * 2)
         else: return res, "fail"
         rs = rows(r.text); res += rs
