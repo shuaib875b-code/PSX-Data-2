@@ -4,7 +4,11 @@ import json, gzip, re, sys
 idx = json.load(open("state/intel_raw/reports_text/index.json"))
 MARK = re.compile(r"\[\[PDFPAGE ([^\]]+)\]\]")
 def load(sym):
-    ann = sorted([(k, v) for k, v in idx[sym].items() if v.get("kind") == "annual"], key=lambda kv: kv[1].get("period_end") or "")
+    # annual reports from the portal ("annual") and from DPS announcements ("annual_report"); a revoked filing is never read
+    import os
+    ann = sorted([(k, v) for k, v in idx[sym].items() if v.get("kind") in ("annual", "annual_report") and v.get("status", "ok") == "ok"
+                  and not re.search(r"revoked", v.get("title") or "", re.I) and os.path.exists(f"state/intel_raw/reports_text/{sym}/{k}.txt.gz")],
+                 key=lambda kv: (kv[1].get("period_end") or "", kv[1].get("date_public") or ""))
     k, v = ann[-1]
     t = gzip.decompress(open(f"state/intel_raw/reports_text/{sym}/{k}.txt.gz", "rb").read()).decode()
     pages = t.split("\f"); out = []

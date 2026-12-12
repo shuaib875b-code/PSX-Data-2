@@ -1,0 +1,73 @@
+name: Intel governance reading (annual report text for named companies)
+on:
+  workflow_dispatch:
+    inputs:
+      symbols:
+        description: "comma list of symbols"
+        required: true
+      annual:
+        description: "annual reports to fetch per company (latest first)"
+        default: "2"
+permissions:
+  contents: write
+concurrency:
+  group: intel-gov-${{ github.run_id }}
+  cancel-in-progress: false
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q requests
+      - name: Exchange company pages and portal report lists
+        run: |
+          python intel/dps_company.py --symbols "${{ github.event.inputs.symbols }}"
+          python intel/filings_index.py --symbols "${{ github.event.inputs.symbols }}"
+      - name: Commit
+        run: |
+          git config user.name "psx-bot"; git config user.email "bot@users.noreply.github.com"
+          for f in state/intel_dps_company.json state/intel_filings_index.json state/intel_raw/portal state/intel_raw/dps; do [ -e "$f" ] && git add "$f"; done
+          git commit -m "Intel gov prep ${{ github.run_id }}" || echo none
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 10)); }; done
+  read:
+    needs: prep
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - run: git pull -q --rebase
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils tesseract-ocr ghostscript
+      - run: pip install -q requests
+      - name: Fetch and read annual reports
+        env:
+          REPORT_TIMEOUT: "2700"
+        run: |
+          SYMS=$(python3 -c "print(','.join('${{ github.event.inputs.symbols }}'.split(',')[${{ matrix.shard }}::8]))")
+          echo "$SYMS" > /tmp/syms; echo "shard ${{ matrix.shard }}: $SYMS"
+          [ -z "$SYMS" ] && exit 0
+          python intel/fetch_reports_pilot.py "$SYMS" --annual ${{ github.event.inputs.annual }} --quarterly 0 || true
+          python intel/extract_qualitative.py "$SYMS" || true
+          python3 - <<'PY'
+          import json, os
+          idx = json.load(open("state/intel_raw/reports_text/index.json"))
+          syms = open("/tmp/syms").read().strip().split(",")
+          os.makedirs("state/intel_raw/reports_index", exist_ok=True)
+          json.dump({s: idx[s] for s in syms if s in idx}, open("state/intel_raw/reports_index/gov_${{ github.run_id }}_${{ matrix.shard }}.json", "w"), separators=(",", ":"))
+          PY
+      - name: Commit
+        if: always()
+        run: |
+          git config user.name "psx-bot"; git config user.email "bot@users.noreply.github.com"
+          git checkout -- state/intel_raw/reports_text/index.json 2>/dev/null || true
+          git add state/intel_qual state/intel_raw/reports_index
+          git commit -m "Intel gov read ${{ github.run_id }} shard ${{ matrix.shard }}" || echo none
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && break || { git rebase --abort 2>/dev/null; sleep $((RANDOM % 20 + 10)); }; done
